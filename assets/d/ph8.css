@@ -139,3 +139,21 @@ html[data-theme="dark"] .spa2 .sp2-mcard{border:0;box-shadow:0 20px 46px -24px r
 
 /* V14: cover anchors replace stretched ::after */
 .lk::after{display:none}
+
+/* ===== V15: section rhythm & identity ===== */
+.sec{position:relative}
+.sec::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(430px,72%);height:1px;background:linear-gradient(90deg,transparent,rgba(180,154,112,.55) 25%,rgba(180,154,112,.55) 75%,transparent);pointer-events:none}
+.sec::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;transform:translateX(-50%) rotate(45deg);background:#B49A70;pointer-events:none}
+html[data-theme="dark"] section[id$="-cafe"]{background:#0D171D}
+html[data-theme="dark"] .sec.rv:not([id]):not(.cta){background:#1B3028}
+section[id$="-cafe"]{padding-block:clamp(84px,12vw,150px)}
+#en [id$="-cafe"] .xhead,#ru [id$="-cafe"] .xhead,#ar [id$="-cafe"] .xhead{flex-direction:column;align-items:center;gap:12px}
+#en [id$="-cafe"] .xht,#ru [id$="-cafe"] .xht,#ar [id$="-cafe"] .xht{text-align:center}
+section[id$="-cafe"] h2::after{margin-inline:auto}
+section[id$="-cafe"] .lead{margin-inline:auto}
+#en [id$="-des"] .xhead,#ru [id$="-des"] .xhead,#en [id$="-dest"] .xhead,#ru [id$="-dest"] .xhead{flex-direction:row-reverse}
+#ar [id$="-des"] .xhead,#ar [id$="-dest"] .xhead{flex-direction:row}
+section[id$="-about"]{text-align:center}
+section[id$="-about"] h2::after{margin-inline:auto}
+.sec.rv:not([id]):not(.cta) h2{text-align:center}
+.sec.rv:not([id]):not(.cta) h2::after{margin-inline:auto}
