@@ -2,10 +2,13 @@
 var A={en:{t:"Dark mode",call:"Call us",wa:"Chat on WhatsApp",m:"Menu",x:"Close menu",c:"Call",w:"WhatsApp"},ru:{t:"Тёмная тема",call:"Позвонить",wa:"Написать в WhatsApp",m:"Меню",x:"Закрыть меню",c:"Позвонить",w:"WhatsApp"},ar:{t:"الوضع الداكن",call:"اتصل بنا",wa:"راسلنا على واتساب",m:"القائمة",x:"إغلاق القائمة",c:"اتصل",w:"واتساب"}};
 var GRW={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};
 function L(){var l=SS.lang();return A[l]?l:"en"}
+var FB=document.createElement("div");FB.className="sfab";FB.innerHTML='<a class="f-call" id="f-call" href="tel:+201027105615"></a><a class="f-wa" id="f-wa" href="https://wa.me/201027105615" target="_blank" rel="noopener"></a>';
+(function(){var hc=document.getElementById("h-call"),hw=document.getElementById("h-wa");var cs=hc&&hc.querySelector("svg"),ws=hw&&hw.querySelector("svg");var fc=FB.querySelector(".f-call"),fw=FB.querySelector(".f-wa");if(cs)fc.appendChild(cs.cloneNode(true));if(ws)fw.appendChild(ws.cloneNode(true));document.body.appendChild(FB)})();
+
 function waHref(){var l=L(),g=(window.GR&&GR[l])||GRW[l],s=window.SRC||"Website";return "https://wa.me/201027105615?text="+encodeURIComponent(g+"\nRef: "+s)}
 function sync(){var t=d.getAttribute("data-theme"),k=A[L()],l=L();b.setAttribute("aria-checked",t==="dark");b.setAttribute("aria-label",k.t);
 var c=document.getElementById("h-call"),w=document.getElementById("h-wa");c.setAttribute("aria-label",k.call);w.setAttribute("aria-label",k.wa);if(!window.SS.waCustom)w.href=waHref();
-mb.setAttribute("aria-label",k.m);dx.setAttribute("aria-label",k.x);dr.setAttribute("aria-label",k.m);
+var fc=document.getElementById("f-call"),fw=document.getElementById("f-wa");if(fc){fc.setAttribute("aria-label",k.call)}if(fw){fw.setAttribute("aria-label",k.wa);fw.href=(SS.waFn?SS.waFn():w.href)}mb.setAttribute("aria-label",k.m);dx.setAttribute("aria-label",k.x);dr.setAttribute("aria-label",k.m);
 var rt=l==="ar"?"rtl":"ltr";hdr.setAttribute("dir",rt);dr.setAttribute("dir",rt);
 var dc=dr.querySelector(".dcall span"),dw=dr.querySelector(".dwa span");if(dc)dc.textContent=k.c;if(dw)dw.textContent=k.w;
 [].forEach.call(dr.querySelectorAll("[data-l]"),function(x){x.classList.toggle("on",x.getAttribute("data-l")===l);x.setAttribute("aria-pressed",x.getAttribute("data-l")===l)});

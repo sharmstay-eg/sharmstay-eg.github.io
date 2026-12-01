@@ -66,3 +66,27 @@ html.dl,html.dl body{overflow:hidden}
 .dhero::before{background:linear-gradient(180deg,rgba(14,28,22,.5) 0,rgba(14,28,22,.12) 30%,rgba(14,28,22,.82) 100%)}
 @media(max-width:780px){.crumbs{font-size:12px;margin-bottom:16px}.dhero h1{font-size:clamp(34px,10vw,48px)}}
 .gal button:nth-child(1) img{position:absolute;inset:0}
+
+/* V6 carousel */
+.car{position:relative;margin-top:22px;margin-inline:calc(-1*clamp(18px,4vw,40px))}
+.car .trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-inline:clamp(18px,4vw,40px);scroll-padding-inline:clamp(18px,4vw,40px)}
+.car .trk::-webkit-scrollbar{display:none}
+.car .sl{flex:0 0 64%;aspect-ratio:16/10;scroll-snap-align:start;padding:0;border:0;background:var(--sf2);border-radius:18px;overflow:hidden;cursor:zoom-in;position:relative}
+.car .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.car .sl .cp{position:absolute;inset-inline:0;bottom:0;padding:34px 16px 12px;color:#fff;font-size:13.5px;text-align:start;background:linear-gradient(transparent,rgba(10,20,15,.72))}
+.car .dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.car .dots i{width:8px;height:8px;border-radius:8px;background:rgba(180,154,112,.35);cursor:pointer;transition:width .3s,background .3s}
+.car .dots i.on{width:26px;background:#B49A70}
+@media(max-width:780px){.car .sl{flex-basis:84%;aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.car .trk{scroll-behavior:auto}}
+
+/* V6 floating buttons */
+.sfab{position:fixed;inset-inline-end:16px;bottom:24px;z-index:850;display:flex;flex-direction:column;gap:12px;align-items:center}
+.sfab a{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.12);transition:transform .2s,box-shadow .2s;text-decoration:none}
+.sfab a:active{transform:scale(.94)}
+.sfab a svg{width:26px;height:26px;display:block}
+.sfab .f-call{background:#B49A70;color:#17342E}
+.sfab .f-wa{background:#25D366;color:#fff}
+html.dl .sfab{display:none}
+@media(max-width:780px){.dp .sfab{bottom:calc(88px + env(safe-area-inset-bottom))}.sfab{inset-inline-end:12px}.sfab a{width:50px;height:50px}}
+@media(prefers-reduced-motion:reduce){.sfab a{transition:none}}
