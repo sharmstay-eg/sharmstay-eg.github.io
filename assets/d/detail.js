@@ -10,6 +10,38 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;
 function ui(k){return U[k]?t(U[k]):k}
 var path="/"+P.type+"/"+P.slug+"/";
 function waLink(){var l=lang(),m=GR[l]+"\n"+t(P.w)+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstay-eg.github.io"+path+"\nRef: "+SRC;return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
+
+var EVS={arrange:{en:"Arrange My Evening",ru:"Организовать мой вечер",ar:"رتّبلي سهرتي"},
+carbtn:{en:"Book a car here",ru:"Заказать машину",ar:"احجز عربية"},
+carkick:{en:"Getting there",ru:"Как добраться",ar:"المواصلات"},
+cartitle:{en:"Book a car to ",ru:"Закажите машину: ",ar:"احجز عربية إلى "},
+carlead:{en:"Your driver takes you there and brings you back. Tell us your hotel and the day on WhatsApp and we arrange the rest.",ru:"Водитель отвезёт вас туда и привезёт обратно. Напишите в WhatsApp отель и день, остальное организуем мы.",ar:"السواق بيوصلك وبيرجعك. قولنا على واتساب الفندق واليوم وإحنا نرتب الباقي."},
+carreq:{en:"Request a car on WhatsApp",ru:"Запросить машину в WhatsApp",ar:"اطلب عربية على واتساب"},
+o1:{en:"Private car",ru:"Легковой автомобиль",ar:"عربية خاصة"},
+o1s:{en:"Standard or premium (Tiggo). Up to 4 passengers, not counting the driver.",ru:"Обычный или премиум (Tiggo). До 4 пассажиров, не считая водителя.",ar:"عادية أو بريميوم (تيجو). لحد 4 ركاب من غير السواق."},
+o2:{en:"Family & Group Minibus",ru:"Минивэн для семьи и группы",ar:"ميني باص للعائلات والمجموعات"},
+o2s:{en:"HiAce. Up to 14 people including the driver.",ru:"HiAce. До 14 человек, включая водителя.",ar:"هاي اس. لحد 14 فرد بالسواق."},
+view:{en:"See the car",ru:"Смотреть",ar:"شوف العربية"},
+all:{en:"See all cars and transfers",ru:"Все машины и трансферы",ar:"كل العربيات والتوصيل"},
+pnote:{en:"The price depends on the car and is shared on WhatsApp.",ru:"Цена зависит от машины и сообщается в WhatsApp.",ar:"السعر حسب العربية وبنبعته على واتساب."},
+exp:{en:"What you can see and experience",ru:"Что вас ждёт",ar:"هتشوف وتعيش إيه"},
+good:{en:"Good to know",ru:"Полезно знать",ar:"حاجات مفيدة"},
+rel:{en:"More evenings in Sharm",ru:"Другие вечера в Шарме",ar:"سهرات تانية في شرم"},
+bk:{en:"Your evening, arranged for you",ru:"Ваш вечер, организованный для вас",ar:"سهرتك، مترتبة ليك"},
+bks:{en:"Tell us the place and the day on WhatsApp. We confirm the details with you there. Nothing is booked until you confirm.",ru:"Напишите место и день в WhatsApp. Детали подтвердим с вами там же. Ничего не бронируется, пока вы не подтвердите.",ar:"قولنا المكان واليوم على واتساب. بنأكد التفاصيل معاك هناك. مفيش حجز غير لما انت تأكد."},
+loc:{en:"Evenings in Sharm",ru:"Вечера в Шарме",ar:"سهرات في شرم"}};
+function E(k){var o=EVS[k];return o[lang()]||o.en}
+function waBase(msg){var l=lang();return "https://wa.me/201027105615?text="+encodeURIComponent(msg+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstay-eg.github.io"+path+"\nRef: "+SRC)}
+function waEv(){var l=lang(),n=t(P.name);return waBase(({en:"Hello! I would like to arrange my evening at "+n+".",ru:"Здравствуйте! Хочу организовать вечер: "+n+".",ar:"أهلاً! عايز أرتب سهرتي في "+n+"."})[l])}
+function waCar(){var l=lang(),n=t(P.name);return waBase(({en:"Hello! I need a car (round trip) to "+n+". Please tell me the options.",ru:"Здравствуйте! Нужна машина туда и обратно: "+n+". Подскажите варианты.",ar:"أهلاً! محتاج عربية رايح جاي لـ "+n+". ممكن تقولولي الخيارات؟"})[l])}
+function evTop(){var l=lang();
+var crumbs='<li><a href="/">'+ui("home")+'</a></li><li><a href="/#cafe">'+esc(ui("cafe"))+'</a></li><li aria-current="page">'+esc(t(P.name))+'</li>';
+var h='<section class="dhero eh"><div class="hbg" style="background-image:url('+P.hero+')"></div><div class="wrap"><ul class="crumbs">'+crumbs+'</ul><p class="eyebrow">'+esc(t(P.loc))+'</p><h1>'+esc(t(P.name))+'</h1><p class="tag">'+esc(t(P.tag))+'</p><div class="hbt"><a class="cta wa" href="'+waEv()+'" target="_blank" rel="noopener">'+WA+E("arrange")+'</a> <a class="cta ghost" href="#car">'+E("carbtn")+'</a></div></div></section>';
+h+='<main id="main"><section class="sec2 evcar" id="car"><div class="wrap"><div class="carbox"><div class="ct"><p class="kick">'+E("carkick")+'</p><h2>'+esc(E("cartitle")+t(P.name))+'</h2><p>'+esc(E("carlead"))+'</p><a class="cta wa" href="'+waCar()+'" target="_blank" rel="noopener">'+WA+E("carreq")+'</a><p class="sm">'+esc(E("pnote"))+'</p></div><div class="opts"><a class="opt" href="/t/premium-private-car/"><b>'+esc(E("o1"))+'</b><span>'+esc(E("o1s"))+'</span><i>'+esc(E("view"))+' →</i></a><a class="opt" href="/t/family-group-minibus/"><b>'+esc(E("o2"))+'</b><span>'+esc(E("o2s"))+'</span><i>'+esc(E("view"))+' →</i></a><a class="opt all" href="/#tr"><b>'+esc(E("all"))+' →</b></a></div></div></div></section>';
+h+='<section class="sec2 intro" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(t(P.name))+'</p><p>'+esc(t(P.intro))+'</p></div></section>';
+h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(E("exp"))+'</p><ol class="steps">'+P.exp.map(function(x){return '<li><h3>'+esc(t(x))+'</h3></li>'}).join("")+'</ol></div></section>';
+return h}
+function evBook(){return '<section class="sec2" id="book" style="padding-top:0"><div class="wrap"><div class="book evb"><div><p class="kick">'+esc(t(P.loc))+'</p><h2>'+esc(E("bk"))+'</h2><p class="sm">'+esc(E("bks"))+'</p></div><dl><div><a class="cta wa" href="'+waEv()+'" target="_blank" rel="noopener">'+WA+E("arrange")+'</a> <a class="cta ghost" href="'+waCar()+'" target="_blank" rel="noopener">'+E("carreq")+'</a></div></dl></div></div></section>'}
 function secName(){return ui(P.sec)}
 function render(){var l=lang(),cta=P.type==="s"?"bookspa":P.type==="t"?"booktr":"book";
 d.setAttribute("dir",l==="ar"?"rtl":"ltr");b.className="dp "+l;
@@ -18,21 +50,24 @@ var parent=P.sec==="cafe"?[["/#cafe",ui("cafe")]]:P.type==="e"?[["/#exp",ui("exp
 var crumbs='<li><a href="/">'+ui("home")+'</a></li>'+parent.map(function(c){return '<li><a href="'+c[0]+'">'+esc(c[1])+'</a></li>'}).join("")+'<li aria-current="page">'+esc(t(P.name))+'</li>';
 var hlk=P.type==="s"?"hl_spa":P.type==="t"?"hl_tr":"hl";
 var priceTxt=P.price?t(P.price):ui("quote");var durTxt=P.dur?t(P.dur):ui("durtbc");
+var EV=P.sec==="cafe"&&!!P.hero;var h;
+if(EV){h=evTop()}else{
 var h='<section class="dhero" style="background-image:url('+hero+')"><div class="wrap"><ul class="crumbs">'+crumbs+'</ul><p class="eyebrow">'+esc(P.type==="e"?secName():P.type==="s"?ui("spa"):ui("tr"))+'</p><h1>'+esc(t(P.name))+'</h1><p class="tag">'+esc(t(P.tag))+'</p><a class="cta" href="#book">'+ui("seemore")+'</a> <a class="cta wa" href="'+waLink()+'" target="_blank" rel="noopener">'+WA+ui(cta)+'</a></div></section>';
 h+='<main id="main"><section class="sec2 intro"><div class="wrap"><p class="kick">'+esc(t(P.name))+'</p><p>'+esc(t(P.intro))+'</p></div></section>';
 h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(ui(hlk))+'</p><h2>'+esc(ui(hlk))+'</h2><ol class="steps">'+P.hl.map(function(x){return '<li><h3>'+esc(t(x[0]))+'</h3><p>'+esc(t(x[1]))+'</p></li>'}).join("")+'</ol></div></section>';
+}
 if(P.gallery.length>=3)h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(ui("gal"))+'</p><h2>'+esc(ui("gal"))+'</h2><div class="car" role="region" aria-roledescription="carousel" aria-label="'+esc(ui("gal"))+'"><div class="trk">'+P.gallery.map(function(g,i){return '<button type="button" class="sl" data-i="'+i+'" aria-label="'+esc(t(g.cap))+'"><img src="'+g.src+'" alt="'+esc(t(g.cap))+'" decoding="async"'+(i>1?' loading="lazy"':'')+'><span class="cp">'+esc(t(g.cap))+'</span></button>'}).join("")+'</div><div class="dots">'+P.gallery.map(function(g,i){return '<i data-d="'+i+'"'+(i===0?' class="on"':'')+'></i>'}).join("")+'</div></div></div></section>';
 h+='<section class="sec2" style="padding-top:0"><div class="wrap three">';
 var inc=(P.inc||[]).map(function(x){return '<li>'+esc(t(x))+'</li>'}).join("");
-h+='<div class="card2"><h3>'+esc(ui("inc"))+'</h3><ul>'+inc+'</ul>'+(P.inc_note?'<p class="note">'+esc(t(P.inc_note))+'</p>':'')+'</div>';
-h+='<div class="card2"><h3>'+esc(ui("info"))+'</h3><ul>'+(P.info||[]).map(function(x){return '<li>'+esc(t(x))+'</li>'}).join("")+'</ul></div>';
-if(P.bring&&P.bring.length)h+='<div class="card2"><h3>'+esc(ui("bring"))+'</h3><ul>'+P.bring.map(function(x){return '<li>'+esc(t(x))+'</li>'}).join("")+'</ul><p class="note">'+esc(ui("bring_note"))+'</p></div>';
+if(!EV)h+='<div class="card2"><h3>'+esc(ui("inc"))+'</h3><ul>'+inc+'</ul>'+(P.inc_note?'<p class="note">'+esc(t(P.inc_note))+'</p>':'')+'</div>';
+h+='<div class="card2"><h3>'+esc(EV?E("good"):ui("info"))+'</h3><ul>'+(P.info||[]).map(function(x){return '<li>'+esc(t(x))+'</li>'}).join("")+'</ul></div>';
+if(!EV&&P.bring&&P.bring.length)h+='<div class="card2"><h3>'+esc(ui("bring"))+'</h3><ul>'+P.bring.map(function(x){return '<li>'+esc(t(x))+'</li>'}).join("")+'</ul><p class="note">'+esc(ui("bring_note"))+'</p></div>';
 h+='</div></section>';
-h+='<section class="sec2" id="book" style="padding-top:0"><div class="wrap"><div class="book"><div><p class="kick">'+esc(ui("price"))+'</p><h2>'+esc(t(P.name))+'</h2><p class="sm">'+esc(ui("note"))+'</p></div><dl><div><dt>'+esc(ui("pricelabel"))+'</dt><dd>'+(P.price?'<span class="pr">'+esc(t(P.price))+'</span>':esc(priceTxt))+'</dd></div>'+(P.type==="t"?'':'<div><dt>'+esc(ui("durlabel"))+'</dt><dd>'+esc(durTxt)+'</dd></div>')+'<div><a class="cta wa" href="'+waLink()+'" target="_blank" rel="noopener">'+WA+ui(cta)+'</a></div></dl></div></div></section>';
+if(EV)h+=evBook();else h+='<section class="sec2" id="book" style="padding-top:0"><div class="wrap"><div class="book"><div><p class="kick">'+esc(ui("price"))+'</p><h2>'+esc(t(P.name))+'</h2><p class="sm">'+esc(ui("note"))+'</p></div><dl><div><dt>'+esc(ui("pricelabel"))+'</dt><dd>'+(P.price?'<span class="pr">'+esc(t(P.price))+'</span>':esc(priceTxt))+'</dd></div>'+(P.type==="t"?'':'<div><dt>'+esc(ui("durlabel"))+'</dt><dd>'+esc(durTxt)+'</dd></div>')+'<div><a class="cta wa" href="'+waLink()+'" target="_blank" rel="noopener">'+WA+ui(cta)+'</a></div></dl></div></div></section>';
 var rel=(P.rel||[]).map(function(k){return D.cards[k]}).filter(Boolean);
-if(rel.length)h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(ui("rel"))+'</p><h2>'+esc(ui("rel"))+'</h2><div class="rel">'+rel.map(function(c){return '<a class="rc" href="'+c.path+'"><div class="im" style="background-image:url('+c.img+')"></div><div class="bd"><h3>'+esc(t(c.name))+'</h3><p>'+esc(t(c.desc))+'</p><span>'+esc(ui("view"))+' →</span></div></a>'}).join("")+'</div></div></section>';
+if(rel.length)h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(EV?E("rel"):ui("rel"))+'</p><h2>'+esc(EV?E("rel"):ui("rel"))+'</h2><div class="rel">'+rel.map(function(c){return '<a class="rc" href="'+c.path+'"><div class="im" style="background-image:url('+c.img+')"></div><div class="bd"><h3>'+esc(t(c.name))+'</h3><p>'+esc(t(c.desc))+'</p><span>'+esc(ui("view"))+' →</span></div></a>'}).join("")+'</div></div></section>';
 h+='</main><footer class="credits"><div class="wrap"><p><b>'+esc(ui("credits"))+':</b></p>'+P.gallery.map(function(g,i){return '<p>'+esc(ui("photo"))+' '+(i+1)+': '+(g.credit?g.credit:'')+'</p>'}).join("")+'</div></footer>';
-h+='<div class="sticky"><div><b>'+esc(t(P.name))+'</b><small>'+esc(P.price?t(P.price):ui("pricewa"))+'</small></div><a class="cta wa" href="'+waLink()+'" target="_blank" rel="noopener">'+esc(ui("sticky_from"))+'</a></div>';
+h+='<div class="sticky"><div><b>'+esc(t(P.name))+'</b><small>'+esc(P.price?t(P.price):ui("pricewa"))+'</small></div><a class="cta wa" href="'+(EV?waEv():waLink())+'" target="_blank" rel="noopener">'+esc(EV?E("arrange"):ui("sticky_from"))+'</a></div>';
 h+='<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" type="button" aria-label="'+ui("close")+'">×</button><button class="pv" type="button" aria-label="'+ui("prev")+'">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="'+ui("next")+'">›</button></div>';
 document.getElementById("app").innerHTML=h;
 document.title=t(P.name)+" | Sharm Stay";
