@@ -157,3 +157,9 @@ section[id$="-about"]{text-align:center}
 section[id$="-about"] h2::after{margin-inline:auto}
 .sec.rv:not([id]):not(.cta) h2{text-align:center}
 .sec.rv:not([id]):not(.cta) h2::after{margin-inline:auto}
+
+/* ===== V16: header glass polish (audit phase 1) ===== */
+.hdr{transition:padding .45s cubic-bezier(.3,.7,.2,1),background-color .5s ease,border-color .5s ease,box-shadow .5s ease,backdrop-filter .5s ease,-webkit-backdrop-filter .5s ease}
+.hdr.sc{background:rgba(16,29,24,.68)!important;backdrop-filter:blur(18px) saturate(1.4)!important;-webkit-backdrop-filter:blur(18px) saturate(1.4)!important;border-bottom:1px solid rgba(180,154,112,.34)!important;box-shadow:0 14px 40px rgba(0,0,0,.28)}
+html:not([data-theme="dark"]) .hdr.sc{background:rgba(252,250,246,.78)!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important;border-bottom:1px solid rgba(180,154,112,.45)!important;box-shadow:0 14px 34px rgba(23,52,46,.12)}
+@media (prefers-reduced-motion:reduce){.hdr,.hdr .logo,.hdr .nv a,.hdr .nv a::after,.hdr .thm,.hdr .thm svg{transition:none!important}}
