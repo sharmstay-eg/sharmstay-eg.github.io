@@ -43,8 +43,23 @@ h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick
 return h}
 function evBook(){return '<section class="sec2" id="book" style="padding-top:0"><div class="wrap"><div class="book evb"><div><p class="kick">'+esc(t(P.loc))+'</p><h2>'+esc(E("bk"))+'</h2><p class="sm">'+esc(E("bks"))+'</p></div><dl><div><a class="cta wa" data-bk="svc" href="'+waEv()+'" target="_blank" rel="noopener">'+WA+E("arrange")+'</a> <a class="cta ghost" href="'+waCar()+'" target="_blank" rel="noopener">'+E("carreq")+'</a></div></dl></div></div></section>'}
 function secName(){return ui(P.sec)}
+function areaPage(l){
+var A=P.arr[l]||P.arr.en,S=P.steps[l]||P.steps.en,LB=P.lab[l]||P.lab.en,msg=t(P.w);
+var wa=waBase(msg);
+var h='<section class="dhero eh"><div class="hbg" style="background-image:url('+P.hero+')"></div><div class="wrap"><ul class="crumbs"><li><a href="/">'+ui("home")+'</a></li><li aria-current="page">'+esc(t(P.name))+'</li></ul><p class="eyebrow">'+esc(t(P.loc))+'</p><h1>'+esc(t(P.h1))+'</h1><div class="hbt"><a class="cta wa" href="'+wa+'" target="_blank" rel="noopener">'+WA+esc(t(P.btn))+'</a></div></div></section>';
+h+='<main id="main"><section class="sec2 intro"><div class="wrap"><p class="kick">'+esc(t(P.name))+'</p><p>'+esc(t(P.intro))+'</p></div></section>';
+h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(LB[0])+'</p><h2>'+esc(LB[0])+'</h2><ol class="steps">'+A.map(function(x){return '<li><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></li>'}).join("")+'</ol></div></section>';
+var rel=(P.rel||[]).map(function(k){return D.cards[k]}).filter(Boolean);
+if(rel.length)h+='<section class="sec2" style="padding-top:0"><div class="wrap"><div class="rel">'+rel.map(function(c){return '<a class="rc" href="'+c.path+'"><div class="im" style="background-image:url('+c.img+')"></div><div class="bd"><h3>'+esc(t(c.name))+'</h3><p>'+esc(t(c.desc))+'</p><span>'+esc(ui("view"))+' →</span></div></a>'}).join("")+'</div></div></section>';
+h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick">'+esc(LB[1])+'</p><h2>'+esc(LB[1])+'</h2><ol class="steps">'+S.map(function(x){return '<li><h3>'+esc(x)+'</h3></li>'}).join("")+'</ol></div></section>';
+h+='<section class="sec2" id="book" style="padding-top:0"><div class="wrap"><div class="book evb"><div><p class="kick">'+esc(t(P.loc))+'</p><h2>'+esc(t(P.name))+'</h2></div><dl><div><a class="cta wa" href="'+wa+'" target="_blank" rel="noopener">'+WA+esc(t(P.btn))+'</a></div></dl></div></div></section>';
+h+='</main>'+(P.cred?'<footer class="credits"><div class="wrap"><p><b>'+esc(ui("credits"))+':</b></p><p>'+esc(ui("photo"))+' 1: '+P.cred+'</p></div></footer>':'');
+document.getElementById("app").innerHTML=h;
+document.title=t(P.title);
+var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute("content",t(P.desc))}
 function render(){var l=lang(),cta=P.type==="s"?"bookspa":P.type==="t"?"booktr":"book";
 d.setAttribute("dir",l==="ar"?"rtl":"ltr");b.className="dp "+l;
+if(P.type==="a"){areaPage(l);return}
 var hero=P.gallery[0].src;
 var parent=P.sec==="cafe"?[["/#cafe",ui("cafe")]]:P.type==="e"?[["/#exp",ui("exp")],["/#"+(P.sec==="sea"?"exp":P.sec),secName()]]:P.type==="s"?[["/#spa",ui("spa")]]:[["/#tr",ui("tr")]];
 var crumbs='<li><a href="/">'+ui("home")+'</a></li>'+parent.map(function(c){return '<li><a href="'+c[0]+'">'+esc(c[1])+'</a></li>'}).join("")+'<li aria-current="page">'+esc(t(P.name))+'</li>';
