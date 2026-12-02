@@ -3,12 +3,12 @@ var D=window.SS_DATA,U=D.ui,P=D.page,b=document.body,d=document.documentElement;
 var L=["en","ru","ar"];function lang(){var l=d.lang;return L.indexOf(l)<0?"en":l}
 var SRCS={ig:"Instagram",tg:"Telegram",fb:"Facebook",ta:"TripAdvisor",rd:"Reddit",web:"Website"};
 var q=(new URLSearchParams(location.search).get("src")||"").toLowerCase();var SRC=SRCS.hasOwnProperty(q)?SRCS[q]:SRCS.web;window.SRC=SRC;
-var GR={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};window.GR=GR;
+var GR={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};if(P.type==="a"&&P.w){GR=P.w}window.GR=GR;
 var WA=D.wa;
 function t(o){return (o&&(o[lang()]||o.en))||""}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function ui(k){return U[k]?t(U[k]):k}
-var path="/"+P.type+"/"+P.slug+"/";
+var path="/"+(P.type==="a"?"areas":P.type)+"/"+P.slug+"/";
 function waLink(){var l=lang(),m=GR[l]+"\n"+t(P.w)+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstay-eg.github.io"+path+"\nRef: "+SRC;return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
 
 var EVS={arrange:{en:"Arrange My Evening",ru:"Организовать мой вечер",ar:"رتّبلي سهرتي"},
@@ -103,6 +103,6 @@ lb.querySelector(".x").onclick=cl;lb.querySelector(".pv").onclick=function(){sho
 var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(li+(dx<0?1:-1))});
 document.onkeydown=function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")cl();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1)}}
 var sv="en";try{sv=localStorage.getItem("ss-lang")||"en"}catch(e){}if(L.indexOf(sv)<0)sv="en";d.lang=sv;
-window.SS={lang:lang,setLang:function(l){d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}render();SS.refresh&&SS.refresh()},key:function(){return P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"},spy:function(){return SS.key()},waCustom:false,waFn:waLink};
+window.SS={lang:lang,setLang:function(l){d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}render();SS.refresh&&SS.refresh()},key:function(){return P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"},spy:function(){return SS.key()},waCustom:false,waFn:P.type==="a"?function(){return waBase(t(P.w))}:waLink};
 render();
 })();
