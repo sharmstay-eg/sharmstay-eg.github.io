@@ -12,7 +12,7 @@ en:{title:"Book with Sharm Stay",sub:"Tell us a few details. We prepare your Wha
  price:"Price",dur:"Duration",name:"Guest name",hotel:"Hotel name",date:"Preferred date",adults:"Adults",children:"Children",room:"Room number (optional)",req:"Special requests (optional)",
  eName:"Please enter your name.",eHotel:"Please enter your hotel.",eDate:"Please choose a date.",ePast:"Please choose today or a later date.",
  submit:"Review my request",rt:"Your request is ready",rn:"Nothing is sent yet. WhatsApp opens with this message, and you press Send yourself.",go:"Continue to WhatsApp",again:"Open WhatsApp again",edit:"Edit details",copy:"Copy message",copied:"Message copied",
- opened:"WhatsApp is opening. Review the message and press Send there.",chg:"Change service",close:"Close",direct:"Prefer to chat first? Open WhatsApp directly",book:"Book",
+ opened:"WhatsApp is opening. Review the message and press Send there.",chg:"Change service",close:"Close",direct:"Prefer to chat first? Open WhatsApp directly",book:"Book",spaNote:"Free hotel transportation. Pay on arrival at the spa, no online payment.",
  minus:"Fewer",plus:"More"},
 ru:{title:"Забронировать в Sharm Stay",sub:"Оставьте несколько данных. Мы подготовим сообщение для WhatsApp, вы проверите его и сами нажмёте «Отправить».",
  k:{e:"Экскурсия",p:"Спа-программа",s:"Спа-процедура",t:"Трансфер",v:"Вечер в городе",g:"Общий вопрос"},
@@ -22,7 +22,7 @@ ru:{title:"Забронировать в Sharm Stay",sub:"Оставьте не�
  price:"Цена",dur:"Длительность",name:"Имя гостя",hotel:"Название отеля",date:"Желаемая дата",adults:"Взрослые",children:"Дети",room:"Номер комнаты (по желанию)",req:"Особые пожелания (по желанию)",
  eName:"Укажите, пожалуйста, ваше имя.",eHotel:"Укажите, пожалуйста, отель.",eDate:"Выберите дату.",ePast:"Выберите сегодняшнюю или более позднюю дату.",
  submit:"Проверить заявку",rt:"Ваша заявка готова",rn:"Пока ничего не отправлено. Откроется WhatsApp с этим сообщением, а «Отправить» вы нажмёте сами.",go:"Перейти в WhatsApp",again:"Открыть WhatsApp снова",edit:"Изменить данные",copy:"Скопировать текст",copied:"Текст скопирован",
- opened:"WhatsApp открывается. Проверьте сообщение и нажмите «Отправить» там.",chg:"Выбрать другую услугу",close:"Закрыть",direct:"Хотите сначала написать? Открыть WhatsApp",book:"Забронировать",
+ opened:"WhatsApp открывается. Проверьте сообщение и нажмите «Отправить» там.",chg:"Выбрать другую услугу",close:"Закрыть",direct:"Хотите сначала написать? Открыть WhatsApp",book:"Забронировать",spaNote:"Бесплатный трансфер из отеля. Оплата на месте в спа, без онлайн-оплаты.",
  minus:"Меньше",plus:"Больше"},
 ar:{title:"احجز مع شرم ستاي",sub:"اكتب لنا بعض التفاصيل. نجهّز لك رسالة واتساب، وتراجعها وتضغط إرسال بنفسك.",
  k:{e:"رحلة",p:"برنامج سبا",s:"جلسة سبا",t:"انتقال",v:"سهرة",g:"استفسار عام"},
@@ -32,7 +32,7 @@ ar:{title:"احجز مع شرم ستاي",sub:"اكتب لنا بعض التفا
  price:"السعر",dur:"المدة",name:"اسم الضيف",hotel:"اسم الفندق",date:"التاريخ المفضل",adults:"البالغون",children:"الأطفال",room:"رقم الغرفة (اختياري)",req:"طلبات خاصة (اختياري)",
  eName:"من فضلك اكتب اسمك.",eHotel:"من فضلك اكتب اسم الفندق.",eDate:"من فضلك اختر التاريخ.",ePast:"اختر تاريخ اليوم أو ما بعده.",
  submit:"مراجعة الطلب",rt:"طلبك جاهز",rn:"لم يُرسل أي شيء بعد. يفتح واتساب بهذه الرسالة وتضغط أنت إرسال.",go:"متابعة إلى واتساب",again:"افتح واتساب مرة أخرى",edit:"تعديل البيانات",copy:"نسخ الرسالة",copied:"تم نسخ الرسالة",
- opened:"جارٍ فتح واتساب. راجع الرسالة واضغط إرسال هناك.",chg:"تغيير الخدمة",close:"إغلاق",direct:"تفضّل المحادثة أولاً؟ افتح واتساب مباشرة",book:"احجز",
+ opened:"جارٍ فتح واتساب. راجع الرسالة واضغط إرسال هناك.",chg:"تغيير الخدمة",close:"إغلاق",direct:"تفضّل المحادثة أولاً؟ افتح واتساب مباشرة",book:"احجز",spaNote:"مواصلات الفندق مجانية. الدفع عند الوصول في السبا، من غير دفع أونلاين.",
  minus:"أقل",plus:"أكثر"}};
 /* message templates */
 var MT={
@@ -57,6 +57,11 @@ function cat(){return window.SS_CAT||[]}
 function find(id){var c=cat();for(var i=0;i<c.length;i++)if(c[i].id===id)return c[i];return null}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 /* state */
+/* Online payment (future): hidden switch, disabled by default. Keep false until the Paymob
+   merchant account is approved and sandbox testing is complete. When enabled, the drawer will
+   offer guests a "pay online in full" choice through the provider's secure hosted checkout.
+   While false, nothing payment-related is rendered and no card or wallet method is shown. */
+var SS_ONLINE_PAY=false;
 var S={svc:null,mode:"fixed",type:"g",step:1,v:{name:"",hotel:"",date:"",adults:2,children:0,room:"",req:""}};
 var root,dlg,el={},lastF=null,built=false,openedOnce=false;
 function waIcon(){var s=document.querySelector("#h-wa svg");return s?s.outerHTML:""}
@@ -115,6 +120,8 @@ function render(keep){var l=lang(),T=TX[l];root.setAttribute("dir",l==="ar"?"rtl
  else{el["bk-kick"].textContent=S.type==="g"?T.k.g:T.seg[S.type];el["bk-ttl"].textContent=svc?pick(svc.n,l):T.title;
   if(svc){var m2="",p2=pick(svc.p,l),d2=pick(svc.d,l);if(p2)m2+='<span>'+esc(T.price)+': <b>'+esc(p2)+'</b></span>';if(d2)m2+='<span>'+esc(T.dur)+': <b>'+esc(d2)+'</b></span>';el["bk-meta"].innerHTML=m2;el["bk-meta"].hidden=!m2}
   else{el["bk-sub"].textContent=T.sub;el["bk-sub"].hidden=false}}
+ var spaSvc=svc?(svc.k==="p"||svc.k==="s"):S.type==="s";
+ if(spaSvc){el["bk-sub"].textContent=T.spaNote;el["bk-sub"].hidden=false}
  /* segmented + select */
  var gen=S.mode==="general";el["bk-seg"].hidden=!gen;el["f-svc"].hidden=!(gen&&S.type!=="g");
  if(gen){el["bk-seg"].innerHTML="";["e","s","t","g"].forEach(function(t){var b=document.createElement("button");b.type="button";b.textContent=T.seg[t];b.setAttribute("aria-pressed",S.type===t);b.onclick=function(){S.type=t;S.svc=null;render()};el["bk-seg"].appendChild(b)});
@@ -135,6 +142,7 @@ function render(keep){var l=lang(),T=TX[l];root.setAttribute("dir",l==="ar"?"rtl
  var errs=root.querySelectorAll(".bk-f.bad");[].forEach.call(errs,function(f){f.classList.remove("bad")});[].forEach.call(root.querySelectorAll("[aria-invalid]"),function(n){n.removeAttribute("aria-invalid")});
  counts();
  el["bk-form"].hidden=S.step!==1;el["bk-rev"].hidden=S.step!==2;
+ if(SS_ONLINE_PAY){/* "pay online in full" option renders here when enabled; intentionally inert while the switch is off */}
  if(S.step===2){var m3=message();el["bk-msg"].textContent=m3;el["bk-msg"].setAttribute("dir",l==="ar"?"rtl":"ltr");el["bk-wa"].href="https://wa.me/"+NUM+"?text="+encodeURIComponent(m3);el["bk-ttl"].textContent=T.rt;el["bk-kick"].textContent=svc?pick(svc.n,l):T.k.g;el["bk-meta"].hidden=true;el["bk-sub"].hidden=true;el["bk-chg"].hidden=true}
 }
 function message(){var l=lang(),M=MT[l],v=S.v,svc=S.svc,L=[],gen=S.mode==="general"&&S.type==="g"&&!svc;

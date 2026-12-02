@@ -116,3 +116,12 @@ html:not([data-theme="dark"]) .book .cta.ghost,html:not([data-theme="dark"]) .ca
 .rc .im{transition:transform .8s}.rc:hover .im{transform:scale(1.05)}
 @media(max-width:780px){.carbox{grid-template-columns:1fr}.dhero.eh{min-height:84vh;padding:110px 0 40px}.eh h1{font-size:clamp(42px,13vw,64px)}}
 @media(prefers-reduced-motion:reduce){.eh .hbg,.eh .eyebrow,.eh h1,.eh .tag,.eh .hbt{animation:none}.opt,.rc .im{transition:none}}
+
+/* V20 spa perks */
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0}
+.perks span{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border-radius:99px;border:1px solid rgba(216,196,154,.55);background:rgba(10,20,15,.32);backdrop-filter:blur(4px);color:#F2EBDD;font-size:13px;font-weight:600;letter-spacing:.02em}
+.perks span::before{content:"";width:7px;height:7px;border-radius:50%;background:#D8C49A;flex:none}
+.book .perks{margin:16px 0 0}
+.book .perks span{border-color:var(--ln);background:var(--sf);color:var(--tx);backdrop-filter:none}
+.book .perks span::before{background:var(--ac)}
+.ar .perks span{font-family:Almarai,Manrope,sans-serif;letter-spacing:0}
