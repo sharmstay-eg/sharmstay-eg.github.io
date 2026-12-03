@@ -1,0 +1,62 @@
+/* LUX: Spa & Salt Cave sections. Deep emerald, champagne gold, in both themes. */
+html[data-theme] .spa2{
+  --g1:#D8BC82;--g2:#B8955A;--gl:rgba(201,169,106,.30);--cream:#F4ECDC;--mute:#B9B5AA;
+  position:relative;color:var(--cream);padding:clamp(84px,10vw,150px) 5vw clamp(90px,10vw,160px);
+  background:
+   radial-gradient(900px 520px at 12% -4%,rgba(201,169,106,.16),transparent 62%),
+   radial-gradient(760px 520px at 96% 38%,rgba(201,169,106,.09),transparent 60%),
+   linear-gradient(180deg,#0C1A15 0%,#102720 46%,#0B1813 100%);
+}
+html[data-theme] .spa2::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(216,188,130,.7),transparent)}
+html[data-theme] .spa2::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(216,188,130,.45),transparent)}
+html[data-theme] .spa2 .sp2-in{max-width:1240px}
+html[data-theme] .spa2 .sp3-top{gap:clamp(36px,6vw,88px);align-items:center}
+html[data-theme] .spa2 .sp2-eyebrow{color:var(--g1);letter-spacing:.38em;font-size:11.5px;margin-bottom:26px}
+html[data-theme] .spa2 .sp2-eyebrow:after{flex:0 0 64px;background:linear-gradient(90deg,var(--g1),transparent)}
+html[data-theme] .spa2 h2{font-size:clamp(42px,6.4vw,88px);line-height:1.02;font-weight:500;letter-spacing:-.01em;max-width:13ch;margin:0 0 26px;
+  background:linear-gradient(180deg,#FBF1D9 10%,#D8BC82 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-theme] .spa2 .sp2-lead{color:#D6D0C3;font-size:clamp(16px,1.35vw,19px);line-height:1.8;max-width:54ch}
+html[data-theme] .spa2 .sp2-note{display:inline-block;margin-top:18px;padding:11px 18px;border:1px solid var(--gl);border-radius:999px;color:var(--g1);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;background:rgba(201,169,106,.06)}
+html[data-theme] .spa2 .sp3-img{position:relative;border-radius:3px;box-shadow:0 50px 90px -40px rgba(0,0,0,.85)}
+html[data-theme] .spa2 .sp3-img{aspect-ratio:5/6}
+html[data-theme] .spa2 .sp3-img:after{border-color:rgba(216,188,130,.7);margin:16px}
+html[data-theme] .spa2 .sp3-img img{transform:none}
+html[data-theme] .spa2 .sp2-sub{display:flex;align-items:center;gap:22px;justify-content:center;text-align:center;margin:clamp(70px,8vw,110px) 0 38px;font-size:clamp(26px,3.4vw,40px);color:var(--cream);font-weight:500;letter-spacing:.01em}
+html[data-theme] .spa2 .sp2-sub::before,html[data-theme] .spa2 .sp2-sub::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(216,188,130,.6))}
+html[data-theme] .spa2 .sp2-sub::after{background:linear-gradient(270deg,transparent,rgba(216,188,130,.6))}
+html[data-theme] .spa2 .sp2-subline{display:none}
+html[data-theme] .spa2 .sp2-card,html[data-theme] .spa2 .sp2-mcard{
+  background:linear-gradient(180deg,#183229 0%,#0F2119 100%);border:1px solid var(--gl);border-radius:4px;color:var(--cream);
+  box-shadow:0 26px 60px -34px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,236,190,.07);
+  transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s ease,box-shadow .5s ease}
+html[data-theme] .spa2 .sp2-card:hover,html[data-theme] .spa2 .sp2-mcard:hover{transform:translateY(-8px);border-color:rgba(216,188,130,.75);box-shadow:0 36px 70px -34px rgba(0,0,0,.95),0 0 0 1px rgba(216,188,130,.18)}
+html[data-theme] .spa2 .sp2-ph::after{background:linear-gradient(180deg,rgba(8,16,12,0) 45%,rgba(8,16,12,.7) 100%)}
+html[data-theme] .spa2 .sp2-body{padding:24px 24px 26px}
+html[data-theme] .spa2 .sp2-body h3{font:500 clamp(24px,2.1vw,30px)/1.15 "Cormorant Garamond",Georgia,serif;color:var(--cream);margin:0 0 10px;letter-spacing:.01em}
+html[data-theme] .spa2 .sp2-dur{color:var(--g1);letter-spacing:.26em;font-size:10.5px}
+html[data-theme] .spa2 .sp2-desc{color:#C9C4B6;line-height:1.7}
+html[data-theme] .spa2 .sp2-tag{background:linear-gradient(135deg,var(--g1),var(--g2));color:#10201A;letter-spacing:.22em;border-radius:2px;padding:7px 12px}
+html[data-theme] .spa2 details{border-top:1px solid rgba(216,188,130,.22)}
+html[data-theme] .spa2 details summary{color:var(--g1);letter-spacing:.2em;font-size:11px;text-transform:uppercase}
+html[data-theme] .spa2 details li{color:#C9C4B6}
+html[data-theme] .spa2 .sp2-price{margin:auto 0 18px}
+html[data-theme] .spa2 .sp2-price b{font-size:clamp(34px,3vw,42px);color:var(--g1);font-weight:500}
+html[data-theme] .spa2 .sp2-price small,html[data-theme] .spa2 .sp3-dur{color:var(--mute);letter-spacing:.1em}
+html[data-theme] .spa2 .sp2-btn{background:linear-gradient(135deg,#E2C98F 0%,#B8955A 100%);color:#10201A;border-radius:2px;letter-spacing:.2em;text-transform:uppercase;font-size:11.5px;font-weight:700;min-height:50px;box-shadow:0 14px 30px -16px rgba(216,188,130,.7)}
+html[data-theme] .spa2 .sp2-btn:hover{background:linear-gradient(135deg,#F0DCA8,#C9A46A)}
+html[data-theme] .spa2 .sp2-card .sp2-btn+.sp2-btn,html[data-theme] .spa2 .sp2-card a.sp2-btn:not(.lk){background:transparent;color:var(--g1);border:1px solid rgba(216,188,130,.55);box-shadow:none}
+html[data-theme] .spa2 .sp2-foot{color:var(--g1);text-align:center;max-width:62ch;margin:clamp(48px,6vw,80px) auto 0;font:italic 500 clamp(18px,1.8vw,23px)/1.6 "Cormorant Garamond",Georgia,serif;padding-top:34px;position:relative}
+html[data-theme] .spa2 .sp2-foot::before{content:"";position:absolute;top:0;left:50%;width:56px;height:1px;margin-left:-28px;background:var(--g1)}
+html[data-theme] .spa2 .sp3-txt .sp2-btn{margin-top:24px;margin-inline-end:10px;padding-inline:28px}
+html[data-theme] .spa2 .sp3-txt .sp2-btn.lk+.sp2-btn.lk{background:transparent;color:var(--g1);border:1px solid rgba(216,188,130,.55);box-shadow:none}
+[dir="rtl"] .spa2 .sp2-eyebrow,[lang="ar"] .spa2 .sp2-eyebrow,[lang="ar"] .spa2 .sp2-dur,[lang="ar"] .spa2 .sp2-btn,[lang="ar"] .spa2 .sp2-note,[lang="ar"] .spa2 details summary{letter-spacing:0}
+[lang="ar"] .spa2 h2{line-height:1.3;max-width:none}
+@media(max-width:900px){
+ html[data-theme] .spa2 .sp3-img{display:block;aspect-ratio:4/3;margin-top:34px}
+  html[data-theme] .spa2 h2{max-width:none}
+ html[data-theme] .spa2 .sp2-note{letter-spacing:.08em}
+}
+@media(prefers-reduced-motion:reduce){html[data-theme] .spa2 .sp2-card,html[data-theme] .spa2 .sp2-mcard{transition:none}}
+html[data-theme] .spa2 .bk-mini{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;margin:10px 0 0;min-height:48px;padding:12px 18px;background:transparent;color:var(--g1);border:1px solid rgba(216,188,130,.55);border-radius:2px;font:700 11.5px/1 Inter,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s,border-color .3s;position:relative;z-index:2}
+html[data-theme] .spa2 .bk-mini:hover{background:rgba(216,188,130,.14);border-color:var(--g1);color:#F4E3B8}
+[lang="ar"] .spa2 .bk-mini{letter-spacing:0}
