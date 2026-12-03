@@ -1,0 +1,44 @@
+# Sharm Stay
+
+> Sharm Stay is a private tours, spa and transfers operator based in Sharm El Sheikh, Egypt. It arranges Red Sea boat trips, desert safaris, city tours to Dahab and Cairo, spa and wellness programs, and private airport transfers. Booking happens directly on WhatsApp in English, Russian or Arabic. No online payment is required: spa programs are paid on arrival with free hotel transportation, trips are confirmed with a deposit when meeting the company representative, and transfers are paid after the service.
+
+## Key facts
+
+- Operator: Sharm Stay, Sharm El Sheikh, South Sinai, Egypt
+- Website: https://sharmstay-eg.github.io/
+- Booking: WhatsApp +20 102 710 5615 (https://wa.me/201027105615)
+- Languages: English, Russian, Arabic
+- Service area: Sharm El Sheikh and day trips across South Sinai, the Red Sea coast, Dahab, Cairo and Luxor
+
+## Signature trips
+
+- Ras Mohammed & White Island: full-day boat trip to the national park with snorkeling stops, about 9 AM to 5 PM. https://sharmstay-eg.github.io/e/ras-mohammed/
+- Snorkeling & Intro Diving: guided reef snorkeling and beginner scuba dives with an instructor. https://sharmstay-eg.github.io/e/snorkeling/
+- Dahab day trip: the laid-back seaside town north of Sharm, with the Blue Hole area and canyon. https://sharmstay-eg.github.io/e/dahab/
+- Desert safari: quad bike and buggy safaris in the Sinai desert, with optional Bedouin dinner and camel riding. https://sharmstay-eg.github.io/e/quad-safari/
+- Cairo by bus: full-day trip to the Pyramids of Giza, the Egyptian Museum and a felucca ride on the Nile. https://sharmstay-eg.github.io/e/cairo/
+- Yacht & boat experiences: private yacht charters, sunset cruises and yacht dinner parties. https://sharmstay-eg.github.io/e/yacht-boat/
+- Mount Moses & St. Catherine: night climb for the sunrise from Mount Sinai. https://sharmstay-eg.github.io/e/mount-moses/
+
+## Spa and wellness
+
+Hotel-spa programs including Turkish hammam, relaxing, Swedish, deep tissue, sports and medical massage. Free round-trip hotel transportation is included for spa bookings; payment is made on arrival at the spa. https://sharmstay-eg.github.io/s/royal-spa/
+
+## Transfers
+
+Private airport pickup and hotel-to-airport transfers in Sharm El Sheikh, premium private cars and family/group minibuses. Transfers are paid after the service is completed. Trips marked "transfer included" include hotel pickup at no extra charge. https://sharmstay-eg.github.io/t/private-airport-pickup/
+
+## How booking works
+
+1. The guest picks a trip, spa program or transfer on the website.
+2. Booking is confirmed in a WhatsApp chat with the team, in the guest's language.
+3. Payment follows the policy of each service: on arrival for spa, deposit on meeting the representative for trips, after the service for transfers.
+
+## Site structure
+
+- Home: https://sharmstay-eg.github.io/
+- Excursions: 27 tours and activities, for example https://sharmstay-eg.github.io/e/ras-mohammed/ and https://sharmstay-eg.github.io/e/cairo/
+- Spa programs: 10 programs, for example https://sharmstay-eg.github.io/s/royal-spa/ and https://sharmstay-eg.github.io/s/turkish-hammam/
+- Transfers: 4 options, for example https://sharmstay-eg.github.io/t/private-airport-pickup/ and https://sharmstay-eg.github.io/t/hotel-to-airport/
+- Area guides: https://sharmstay-eg.github.io/areas/naama-bay/ , https://sharmstay-eg.github.io/areas/hadaba/ , https://sharmstay-eg.github.io/areas/nabq-bay/
+- Sitemap: https://sharmstay-eg.github.io/sitemap.xml
