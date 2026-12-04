@@ -1,0 +1,7 @@
+/* Sharm Stay brand mark - approved final artwork. Header mark inherits the text colour; footer uses the gold lockup. */
+.hdr .logo{display:inline-flex;align-items:center;gap:.3em}
+.hdr .logo .lg-mk{display:block;flex:0 0 auto;width:1em;height:1.28em;background-color:currentColor;-webkit-mask-image:url(/assets/brand/sharmstay-mark-tight.png);mask-image:url(/assets/brand/sharmstay-mark-tight.png);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
+.foot .fl{line-height:0;margin:0 0 8px}
+.foot .fl .lg-lock{display:inline-block;width:152px;height:144px;background-color:#C2AF8F;-webkit-mask-image:url(/assets/brand/sharmstay-lockup-onecolour.png);mask-image:url(/assets/brand/sharmstay-lockup-onecolour.png);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
+.top .lg{display:inline-flex;align-items:center;gap:.3em}
+.top .lg .lg-mk{display:block;flex:0 0 auto;width:1em;height:1.28em;background-color:currentColor;-webkit-mask-image:url(/assets/brand/sharmstay-mark-tight.png);mask-image:url(/assets/brand/sharmstay-mark-tight.png);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
