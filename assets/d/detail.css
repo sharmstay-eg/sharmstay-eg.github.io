@@ -125,3 +125,45 @@ html:not([data-theme="dark"]) .book .cta.ghost,html:not([data-theme="dark"]) .ca
 .book .perks span{border-color:var(--ln);background:var(--sf);color:var(--tx);backdrop-filter:none}
 .book .perks span::before{background:var(--ac)}
 .ar .perks span{font-family:Almarai,Manrope,sans-serif;letter-spacing:0}
+
+
+/* price line + inclusions on related/area cards */
+.xc2 .cb{background:linear-gradient(to top,rgba(9,19,15,.96) 0%,rgba(9,19,15,.9) 45%,rgba(9,19,15,.55) 74%,rgba(9,19,15,0) 100%);padding-top:38px}
+.pzline{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.pzline b{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(24px,2.6vw,31px);line-height:1;color:var(--gold)}
+.pzline span{font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.pzi{margin:6px 0 10px;font-size:12.5px;line-height:1.5;color:var(--mu)}
+.rc .pzline{margin:6px 0 0}
+.rc .pzline b{font-size:24px}
+.rc .pzi{margin:4px 0 10px;font-size:12px}
+.sticky b{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:21px;line-height:1.05;color:var(--gold);display:block}
+.sticky small{display:block;font-size:11px;line-height:1.3;color:var(--mu)}
+html[lang="ar"] .sticky b,html[lang="ar"] .pzline b,html[lang="ar"] .rc .pzline b{font-family:Almarai,sans-serif}
+
+dl>div:has(dd:empty){display:none}
+
+/* merged beauty pages */
+.smcombo{padding-top:0}
+.smc{border:1px solid var(--ln);background:var(--sf);border-radius:18px;padding:22px 20px}
+.smc h2{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.6vw,32px);margin:0 0 6px}
+.smcn{margin:0;color:var(--mu);font-size:13.5px;line-height:1.5}
+.smsec{scroll-margin-top:90px}
+.smsec h2{font-family:"Cormorant Garamond",serif;font-size:clamp(25px,2.8vw,33px);margin:0 0 8px}
+.smdesc{margin:6px 0 16px;color:var(--mu);font-size:15px;line-height:1.6;max-width:60ch}
+.smgal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.smgal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.sminc{margin:0 0 18px;padding-inline-start:18px;color:var(--mu);font-size:14px;line-height:1.7}
+@media(max-width:700px){.smgal{grid-template-columns:repeat(2,1fr)}}
+
+/* commissioned hero: one frame per breakpoint, warm scrim on the type side only */
+.dhero .hbg-m{display:none}
+.dhero.scrim-l .hbg:not(.hbg-m){animation:none;background-position:50% 26%}
+.dhero.scrim-l .wrap{position:relative;z-index:2}
+.dhero.scrim-l::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(96deg,rgba(26,17,11,.72) 0%,rgba(26,17,11,.5) 26%,rgba(26,17,11,.2) 46%,rgba(26,17,11,0) 62%)}
+@media(min-width:781px){[dir="rtl"] .dhero.scrim-l .hbg:not(.hbg-m){transform:scaleX(-1)}[dir="rtl"] .dhero.scrim-l::after{background:linear-gradient(264deg,rgba(26,17,11,.72) 0%,rgba(26,17,11,.5) 26%,rgba(26,17,11,.2) 46%,rgba(26,17,11,0) 62%)}}
+@media(max-width:780px){
+  .dhero .hbg-m{display:block}
+  .dhero.scrim-l .hbg:not(.hbg-m){background-image:none!important}
+  .dhero.scrim-l::after{background:linear-gradient(0deg,rgba(26,17,11,.82) 0%,rgba(26,17,11,.6) 30%,rgba(26,17,11,.28) 52%,rgba(26,17,11,0) 70%)}
+}
