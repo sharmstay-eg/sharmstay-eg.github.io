@@ -167,3 +167,6 @@ dl>div:has(dd:empty){display:none}
   .dhero.scrim-l .hbg:not(.hbg-m){background-image:none!important}
   .dhero.scrim-l::after{background:linear-gradient(0deg,rgba(26,17,11,.82) 0%,rgba(26,17,11,.6) 30%,rgba(26,17,11,.28) 52%,rgba(26,17,11,0) 70%)}
 }
+
+.card2 h4.subh{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--ac);margin:16px 0 10px}
+.card2 ul.exc li::before{background:none;border:1.5px solid var(--ac);border-radius:2px}
