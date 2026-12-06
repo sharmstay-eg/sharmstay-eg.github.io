@@ -5,28 +5,28 @@
 ## Key facts
 
 - Operator: Sharm Stay, Sharm El Sheikh, South Sinai, Egypt
-- Website: https://sharmstay-eg.github.io/
+- Website: https://sharmstayeg.com/
 - Booking: WhatsApp +20 102 710 5615 (https://wa.me/201027105615)
 - Languages: English, Russian, Arabic
-- Photo credits: https://sharmstay-eg.github.io/credits/
+- Photo credits: https://sharmstayeg.com/credits/
 - Service area: Sharm El Sheikh and day trips across South Sinai, the Red Sea coast, Dahab, Cairo and Luxor
 
 ## Signature trips
 
-- Ras Mohammed & White Island: full-day boat trip to the national park with snorkeling stops, about 9 AM to 5 PM. https://sharmstay-eg.github.io/e/ras-mohammed/
-- Snorkeling & Intro Diving: guided reef snorkeling and beginner scuba dives with an instructor. https://sharmstay-eg.github.io/e/snorkeling/
-- Dahab day trip: the laid-back seaside town north of Sharm, with the Blue Hole area and canyon. https://sharmstay-eg.github.io/e/dahab/
-- Desert safari: quad bike and buggy safaris in the Sinai desert, with optional Bedouin dinner and camel riding. https://sharmstay-eg.github.io/e/quad-safari/
-- Cairo by bus: full-day trip to the Pyramids of Giza, the Egyptian Museum and a felucca ride on the Nile. https://sharmstay-eg.github.io/e/cairo/
-- Mount Moses & St. Catherine: night climb for the sunrise from Mount Sinai. https://sharmstay-eg.github.io/e/mount-moses/
+- Ras Mohammed & White Island: full-day boat trip to the national park with snorkeling stops, about 9 AM to 5 PM. https://sharmstayeg.com/e/ras-mohammed/
+- Snorkeling & Intro Diving: guided reef snorkeling and beginner scuba dives with an instructor. https://sharmstayeg.com/e/snorkeling/
+- Dahab day trip: the laid-back seaside town north of Sharm, with the Blue Hole area and canyon. https://sharmstayeg.com/e/dahab/
+- Desert safari: quad bike and buggy safaris in the Sinai desert, with optional Bedouin dinner and camel riding. https://sharmstayeg.com/e/quad-safari/
+- Cairo by bus: full-day trip to the Pyramids of Giza, the Egyptian Museum and a felucca ride on the Nile. https://sharmstayeg.com/e/cairo/
+- Mount Moses & St. Catherine: night climb for the sunrise from Mount Sinai. https://sharmstayeg.com/e/mount-moses/
 
 ## Spa and wellness
 
-Hotel-spa programs including Turkish hammam, relaxing, Swedish, deep tissue, sports and medical massage. Free round-trip hotel transportation is included for spa bookings; payment is made on arrival at the spa. https://sharmstay-eg.github.io/s/royal-spa/
+Hotel-spa programs including Turkish hammam, relaxing, Swedish, deep tissue, sports and medical massage. Free round-trip hotel transportation is included for spa bookings; payment is made on arrival at the spa. https://sharmstayeg.com/s/royal-spa/
 
 ## Transfers
 
-Private airport pickup and hotel-to-airport transfers in Sharm El Sheikh, premium private cars and family/group minibuses. Transfers are paid after the service is completed. Trips marked "transfer included" include hotel pickup at no extra charge. https://sharmstay-eg.github.io/t/private-airport-pickup/
+Private airport pickup and hotel-to-airport transfers in Sharm El Sheikh, premium private cars and family/group minibuses. Transfers are paid after the service is completed. Trips marked "transfer included" include hotel pickup at no extra charge. https://sharmstayeg.com/t/private-airport-pickup/
 
 ## How booking works
 
@@ -36,9 +36,9 @@ Private airport pickup and hotel-to-airport transfers in Sharm El Sheikh, premiu
 
 ## Site structure
 
-- Home: https://sharmstay-eg.github.io/
-- Excursions: 27 tours and activities, for example https://sharmstay-eg.github.io/e/ras-mohammed/ and https://sharmstay-eg.github.io/e/cairo/
-- Spa programs: 10 programs, for example https://sharmstay-eg.github.io/s/royal-spa/ and https://sharmstay-eg.github.io/s/turkish-hammam/
-- Transfers: 4 options, for example https://sharmstay-eg.github.io/t/private-airport-pickup/ and https://sharmstay-eg.github.io/t/hotel-to-airport/
-- Area guides: https://sharmstay-eg.github.io/areas/naama-bay/ , https://sharmstay-eg.github.io/areas/hadaba/ , https://sharmstay-eg.github.io/areas/nabq-bay/
-- Sitemap: https://sharmstay-eg.github.io/sitemap.xml
+- Home: https://sharmstayeg.com/
+- Excursions: 27 tours and activities, for example https://sharmstayeg.com/e/ras-mohammed/ and https://sharmstayeg.com/e/cairo/
+- Spa programs: 10 programs, for example https://sharmstayeg.com/s/royal-spa/ and https://sharmstayeg.com/s/turkish-hammam/
+- Transfers: 4 options, for example https://sharmstayeg.com/t/private-airport-pickup/ and https://sharmstayeg.com/t/hotel-to-airport/
+- Area guides: https://sharmstayeg.com/areas/naama-bay/ , https://sharmstayeg.com/areas/hadaba/ , https://sharmstayeg.com/areas/nabq-bay/
+- Sitemap: https://sharmstayeg.com/sitemap.xml
