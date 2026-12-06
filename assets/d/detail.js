@@ -9,7 +9,7 @@ function t(o){return (o&&(o[lang()]||o.en))||""}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function ui(k){return U[k]?t(U[k]):k}
 var path="/"+(P.type==="a"?"areas":P.type)+"/"+P.slug+"/";
-function waLink(){var l=lang(),m=GR[l]+"\n"+t(P.w)+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstay-eg.github.io/";return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
+function waLink(){var l=lang(),m=GR[l]+"\n"+t(P.w)+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstayeg.com/";return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
 
 var EVS={exc:{en:"Not included",ru:"Не включено",ar:"غير مشمول"},daysl:{en:"Runs",ru:"Дни",ar:"أيام التشغيل"},pickupl:{en:"Pickup",ru:"Трансфер",ar:"الاستلام"},childl:{en:"Children",ru:"Дети",ar:"الأطفال"},arrange:{en:"Arrange My Evening",ru:"Организовать мой вечер",ar:"رتّبلي سهرتي"},
 carbtn:{en:"Book a car here",ru:"Заказать машину",ar:"احجز عربية"},
@@ -34,7 +34,7 @@ function E(k){var o=EVS[k];return o[lang()]||o.en}
 var BEAU={"haircut":1,"barbering":1,"hair-styling":1,"wash-blow-dry":1,"facial":1,"hydro-facial":1,"manicure":1,"pedicure":1}; var SPK={beauTr:{en:"Free transfer with any spa booking, $10 for beauty only",ru:"Трансфер бесплатно при любой записи в спа, $10 только за красоту",ar:"المواصلات مجانية مع أي حجز في السبا، و$10 لو بيوتي بس"},freeTr:{en:"Free hotel transportation",ru:"Бесплатный трансфер из отеля",ar:"مواصلات الفندق مجانية"},payArr:{en:"Pay on arrival",ru:"Оплата на месте",ar:"الدفع عند الوصول"}};
 function SP(k){var o=SPK[k];return o[lang()]||o.en}
 function spaPerks(){return P.type==="s"?'<p class="perks"><span>'+esc(SP(BEAU[P.slug]?"beauTr":"freeTr"))+'</span><span>'+esc(SP("payArr"))+'</span></p>':""}
-function waBase(msg){var l=lang();return "https://wa.me/201027105615?text="+encodeURIComponent(msg+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstay-eg.github.io/")}
+function waBase(msg){var l=lang();return "https://wa.me/201027105615?text="+encodeURIComponent(msg+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstayeg.com/")}
 function waEv(){var l=lang(),n=t(P.name);return waBase(({en:"Hello! I would like to arrange my evening at "+n+".",ru:"Здравствуйте! Хочу организовать вечер: "+n+".",ar:"أهلاً! عايز أرتب سهرتي في "+n+"."})[l])}
 function waCar(){var l=lang(),n=t(P.name);return waBase(({en:"Hello! I need a car (round trip) to "+n+". Please tell me the options.",ru:"Здравствуйте! Нужна машина туда и обратно: "+n+". Подскажите варианты.",ar:"أهلاً! محتاج عربية رايح جاي لـ "+n+". ممكن تقولولي الخيارات؟"})[l])}
 function evTop(){var l=lang();

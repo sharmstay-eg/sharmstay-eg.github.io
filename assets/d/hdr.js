@@ -5,7 +5,7 @@ function L(){var l=SS.lang();return A[l]?l:"en"}
 var FB=document.createElement("div");FB.className="sfab";FB.innerHTML='<a class="f-call" id="f-call" href="tel:+201027105615"></a><a class="f-wa" id="f-wa" href="https://wa.me/201027105615" target="_blank" rel="noopener"></a>';
 (function(){var hc=document.getElementById("h-call"),hw=document.getElementById("h-wa");var cs=hc&&hc.querySelector("svg"),ws=hw&&hw.querySelector("svg");var fc=FB.querySelector(".f-call"),fw=FB.querySelector(".f-wa");if(cs)fc.appendChild(cs.cloneNode(true));if(ws)fw.appendChild(ws.cloneNode(true));document.body.appendChild(FB)})();
 
-function waHref(){var l=L(),g=(window.GR&&GR[l])||GRW[l],s=window.SRC||"Website";return "https://wa.me/201027105615?text="+encodeURIComponent(g+"\nRef: "+s+"\nhttps://sharmstay-eg.github.io/")}
+function waHref(){var l=L(),g=(window.GR&&GR[l])||GRW[l],s=window.SRC||"Website";return "https://wa.me/201027105615?text="+encodeURIComponent(g+"\nRef: "+s+"\nhttps://sharmstayeg.com/")}
 function sync(){var t=d.getAttribute("data-theme"),k=A[L()],l=L();b.setAttribute("aria-checked",t==="dark");b.setAttribute("aria-label",k.t);
 var c=document.getElementById("h-call"),w=document.getElementById("h-wa");c.setAttribute("aria-label",k.call);w.setAttribute("aria-label",k.wa);if(!window.SS.waCustom)w.href=waHref();var dq=document.querySelector(".dwa");if(dq&&!window.SS.waCustom)dq.href=waHref();
 var fc=document.getElementById("f-call"),fw=document.getElementById("f-wa");if(fc){fc.setAttribute("aria-label",k.call)}if(fw){fw.setAttribute("aria-label",k.wa);fw.href=(SS.waFn?SS.waFn():w.href)}mb.setAttribute("aria-label",k.m);dx.setAttribute("aria-label",k.x);dr.setAttribute("aria-label",k.m);

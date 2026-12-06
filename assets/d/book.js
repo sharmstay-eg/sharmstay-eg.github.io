@@ -217,7 +217,7 @@ function message(){var l=lang(),M=MT[l],v=S.v,svc=S.svc,L=[],gen=S.mode==="gener
  var rr=calc();if(rr)L.push("",M.total+": $"+rr.num+" ("+M.totalNote+")");
  L.push("",gen?M.closeG:M.close,"",M.thanks,"",M.page+": "+ORIGIN+location.pathname,M.ref+": "+(window.SRC||"Website"),"https://sharmstayeg.com/");return L.join("\n")}
 function directLink(){var l=lang(),svc=S.svc,GR=window.GR||{en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};
- var t=(GR[l]||GR.en)+(svc?"\n"+MT[l].lab[svc.k]+": "+pick(svc.n,l):"")+"\n"+MT[l].page+": "+ORIGIN+location.pathname+"\nRef: "+(window.SRC||"Website")+"\nhttps://sharmstay-eg.github.io/";return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
+ var t=(GR[l]||GR.en)+(svc?"\n"+MT[l].lab[svc.k]+": "+pick(svc.n,l):"")+"\n"+MT[l].page+": "+ORIGIN+location.pathname+"\nRef: "+(window.SRC||"Website")+"\nhttps://sharmstayeg.com/";return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
 function submit(){var l=lang(),T=TX[l],v=S.v,bad=null,full=needsFull();
  function mark(k,ok){var f=el["f-"+k],i=el["i-"+k];if(!ok){f.classList.add("bad");i.setAttribute("aria-invalid","true");if(!bad)bad=i}else{f.classList.remove("bad");i.removeAttribute("aria-invalid")}}
  mark("name",!!v.name.trim());
