@@ -900,13 +900,13 @@ var io=("IntersectionObserver" in window)?new IntersectionObserver(function(en){
 document.documentElement.classList.add("js");
 try{localStorage.removeItem("lang");localStorage.removeItem("language")}catch(e){}
 var HASHK=(location.hash||"").replace("#","");if(location.hash){history.replaceState(null,"",location.pathname+location.search)}
-document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList.contains("pf"))return;ev.preventDefault();var p=f.getAttribute("data-msg").split("|");var v=function(n){return(f.elements[n].value||"").trim()};var r=f.querySelector("input[type=radio]:checked");var t=p[0];if(v("hotel"))t+="\n"+p[1]+": "+v("hotel");if(v("day"))t+="\n"+p[2]+": "+v("day");if(v("tm"))t+="\n"+p[3]+": "+v("tm");t+="\n"+p[4]+": "+v("g");if(r)t+="\n"+p[5]+": "+r.value;if(v("notes"))t+="\n"+p[7]+": "+v("notes");t+="\n"+p[6]+"\nRef: "+(window.SRC||"Website");window.open("https://wa.me/201027105615?text="+encodeURIComponent(t),"_blank","noopener")});
+document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList.contains("pf"))return;ev.preventDefault();var p=f.getAttribute("data-msg").split("|");var v=function(n){return(f.elements[n].value||"").trim()};var r=f.querySelector("input[type=radio]:checked");var t=p[0];if(v("hotel"))t+="\n"+p[1]+": "+v("hotel");if(v("day"))t+="\n"+p[2]+": "+v("day");if(v("tm"))t+="\n"+p[3]+": "+v("tm");t+="\n"+p[4]+": "+v("g");if(r)t+="\n"+p[5]+": "+r.value;if(v("notes"))t+="\n"+p[7]+": "+v("notes");t+="\n"+p[6]+"\nRef: "+(window.SRC||"Website")+"\nhttps://sharmstay-eg.github.io/";window.open("https://wa.me/201027105615?text="+encodeURIComponent(t),"_blank","noopener")});
 
 
 var SRCS={ig:"Instagram",tg:"Telegram",fb:"Facebook",ta:"TripAdvisor",rd:"Reddit",web:"Website"};
 var q=(new URLSearchParams(location.search).get("src")||"").toLowerCase();var SRC=SRCS.hasOwnProperty(q)?SRCS[q]:SRCS.web;window.SRC=SRC;
 var GR={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};
-document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){var lg=a.closest(".lang");var id=lg?lg.id:"en";var w=a.getAttribute("data-w");a.href="https://wa.me/201027105615?text="+encodeURIComponent(GR[id]+(w?"\n"+w:"")+"\nRef: "+SRC)});
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){var lg=a.closest(".lang");var id=lg?lg.id:"en";var w=a.getAttribute("data-w");a.href="https://wa.me/201027105615?text="+encodeURIComponent(GR[id]+(w?"\n"+w:"")+"\nRef: "+SRC+"\nhttps://sharmstay-eg.github.io/")});
 L.forEach(function(x){document.getElementById("b-"+x).onclick=function(){SS.setLang(x);window.scrollTo(0,0)}});var SV="en";try{SV=localStorage.getItem("ss-lang")||"en"}catch(e){}s(SV);if(HASHK){var tg=document.getElementById(document.documentElement.lang+"-"+HASHK.replace(/^(en|ru|ar)-/,""));if(tg)setTimeout(function(){tg.scrollIntoView()},60)}
 window.addEventListener("scroll",function(){document.querySelector(".hdr").classList.toggle("sc",window.scrollY>40)},{passive:true});
 (function(){if(!window.matchMedia||!matchMedia("(hover:hover) and (pointer:fine)").matches||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
@@ -948,7 +948,7 @@ function L(){var l=SS.lang();return A[l]?l:"en"}
 var FB=document.createElement("div");FB.className="sfab";FB.innerHTML='<a class="f-call" id="f-call" href="tel:+201027105615"></a><a class="f-wa" id="f-wa" href="https://wa.me/201027105615" target="_blank" rel="noopener"></a>';
 (function(){var hc=document.getElementById("h-call"),hw=document.getElementById("h-wa");var cs=hc&&hc.querySelector("svg"),ws=hw&&hw.querySelector("svg");var fc=FB.querySelector(".f-call"),fw=FB.querySelector(".f-wa");if(cs)fc.appendChild(cs.cloneNode(true));if(ws)fw.appendChild(ws.cloneNode(true));document.body.appendChild(FB)})();
 
-function waHref(){var l=L(),g=(window.GR&&GR[l])||GRW[l],s=window.SRC||"Website";return "https://wa.me/201027105615?text="+encodeURIComponent(g+"\nRef: "+s)}
+function waHref(){var l=L(),g=(window.GR&&GR[l])||GRW[l],s=window.SRC||"Website";return "https://wa.me/201027105615?text="+encodeURIComponent(g+"\nRef: "+s+"\nhttps://sharmstay-eg.github.io/")}
 function sync(){var t=d.getAttribute("data-theme"),k=A[L()],l=L();b.setAttribute("aria-checked",t==="dark");b.setAttribute("aria-label",k.t);
 var c=document.getElementById("h-call"),w=document.getElementById("h-wa");c.setAttribute("aria-label",k.call);w.setAttribute("aria-label",k.wa);if(!window.SS.waCustom)w.href=waHref();
 var fc=document.getElementById("f-call"),fw=document.getElementById("f-wa");if(fc){fc.setAttribute("aria-label",k.call)}if(fw){fw.setAttribute("aria-label",k.wa);fw.href=(SS.waFn?SS.waFn():w.href)}mb.setAttribute("aria-label",k.m);dx.setAttribute("aria-label",k.x);dr.setAttribute("aria-label",k.m);
