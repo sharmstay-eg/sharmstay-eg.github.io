@@ -10,7 +10,7 @@ function sync(){var t=d.getAttribute("data-theme"),k=A[L()],l=L();b.setAttribute
 var c=document.getElementById("h-call"),w=document.getElementById("h-wa");c.setAttribute("aria-label",k.call);w.setAttribute("aria-label",k.wa);if(!window.SS.waCustom)w.href=waHref();var dq=document.querySelector(".dwa");if(dq&&!window.SS.waCustom)dq.href=waHref();
 var fc=document.getElementById("f-call"),fw=document.getElementById("f-wa");if(fc){fc.setAttribute("aria-label",k.call)}if(fw){fw.setAttribute("aria-label",k.wa);fw.href=(SS.waFn?SS.waFn():w.href)}mb.setAttribute("aria-label",k.m);dx.setAttribute("aria-label",k.x);dr.setAttribute("aria-label",k.m);
 var rt=l==="ar"?"rtl":"ltr";hdr.setAttribute("dir",rt);dr.setAttribute("dir",rt);
-var dc=dr.querySelector(".dcall span"),dw=dr.querySelector(".dwa span");if(dc)dc.textContent=k.c;if(dw)dw.textContent=k.w;
+var dc=dr.querySelector(".dcall span"),dw=dr.querySelector(".dwa span");if(dc)dc.textContent=k.c;if(dw)dw.textContent=k.w;var da=dr.querySelector(".dwa");if(da&&!(window.SS&&window.SS.waCustom))da.href=waHref();
 [].forEach.call(dr.querySelectorAll("[data-l]"),function(x){x.classList.toggle("on",x.getAttribute("data-l")===l);x.setAttribute("aria-pressed",x.getAttribute("data-l")===l)});
 [].forEach.call(dr.querySelectorAll(".bnv"),function(n){n.classList.toggle("on",n.classList.contains("bnv-"+l))});
 var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#142720":"#17342E");mark()}
