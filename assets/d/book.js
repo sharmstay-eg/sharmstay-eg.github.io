@@ -1,6 +1,7 @@
 (function(){
 if(window.__ssBook)return;window.__ssBook=1;
 var d=document.documentElement,NUM="201027105615",ORIGIN="https://sharmstayeg.com";
+var SAVE_URL="https://rezazgchtwbulnezfmnz.supabase.co/rest/v1/rpc/submit_booking_request_web",SAVE_KEY="sb_publishable_Gpzk45U-kG1Eulj2ZPGKsQ_nNl3nXzJ";
 var LG=["en","ru","ar"];
 function lang(){var l=d.lang;return LG.indexOf(l)<0?"en":l}
 var TX={
@@ -218,14 +219,26 @@ function message(){var l=lang(),M=MT[l],v=S.v,svc=S.svc,L=[],gen=S.mode==="gener
  L.push("",gen?M.closeG:M.close,"",M.thanks,"",M.page+": "+ORIGIN+location.pathname,M.ref+": "+(window.SRC||"Website"),"https://sharmstayeg.com/");return L.join("\n")}
 function directLink(){var l=lang(),svc=S.svc,GR=window.GR||{en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};
  var t=(GR[l]||GR.en)+(svc?"\n"+MT[l].lab[svc.k]+": "+pick(svc.n,l):"")+"\n"+MT[l].page+": "+ORIGIN+location.pathname+"\nRef: "+(window.SRC||"Website")+"\nhttps://sharmstayeg.com/";return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
+function saveReq(){if(S.saved)return;S.saved=1;
+ try{var v=S.v,svc=S.svc,lg=lang(),t=tierOf();
+  var svcType=svc?(svc.k==="t"?"transfer":(svc.k==="p"||svc.k==="s")?"spa":"experience"):(S.type==="t"?"transfer":S.type==="s"?"spa":S.type==="e"?"experience":"other");
+  var bits=[];if(svc)bits.push("Service: "+pick(svc.n,lg));if(t)bits.push("Option: "+pick(t.n,lg));
+  if(S.v.tr)bits.push("Transfer: "+(S.v.tr==="van"?"HiAce":"Small car"));
+  var ex=[];(svc&&svc.a?svc.a:[]).forEach(function(x){if(v.addons&&v.addons[x.id])ex.push(pick(x.n,lg))});if(ex.length)bits.push("Extras: "+ex.join(", "));
+  if(v.req.trim())bits.push(v.req.trim());
+  var body={p_name:v.name,p_whatsapp:null,p_hotel:v.hotel||null,p_date:v.date||null,p_time:null,
+   p_guests:(+v.adults||1),p_service:svcType,p_notes:bits.join(" · ").slice(0,1000)||null,
+   p_lang:lg,p_hp:"",p_pickup:null,p_room:v.room||null,p_children:(+v.children||0)};
+  fetch(SAVE_URL,{method:"POST",headers:{"Content-Type":"application/json",apikey:SAVE_KEY,Authorization:"Bearer "+SAVE_KEY},body:JSON.stringify(body)}).catch(function(){});
+ }catch(e){}}
 function submit(){var l=lang(),T=TX[l],v=S.v,bad=null,full=needsFull();
  function mark(k,ok){var f=el["f-"+k],i=el["i-"+k];if(!ok){f.classList.add("bad");i.setAttribute("aria-invalid","true");if(!bad)bad=i}else{f.classList.remove("bad");i.removeAttribute("aria-invalid")}}
  mark("name",!!v.name.trim());
  if(full){mark("hotel",!!v.hotel.trim());var okd=!!v.date;var pastD=okd&&v.date<today();el["e-date"].textContent=!okd?T.eDate:T.ePast;mark("date",okd&&!pastD)}
  else{mark("hotel",true);mark("date",true)}
  if(bad){bad.focus();bad.scrollIntoView({block:"center"});el["bk-live"].textContent=bad.parentNode.querySelector(".bk-e").textContent;return}
- S.step=2;render();var sc=root.querySelector(".bk-scroll");sc.scrollTop=0;setTimeout(function(){el["bk-wa"].focus({preventScroll:true})},50)}
-function open(svc,mode,type){build();lastF=document.activeElement;S.step=1;S.svc=svc||null;S.mode=svc&&mode!=="general"?"fixed":"general";S.type=svc?kType(svc):(type||"g");if(svc&&svc.k==="v"&&mode==="general")S.type="g";
+ saveReq();S.step=2;render();var sc=root.querySelector(".bk-scroll");sc.scrollTop=0;setTimeout(function(){el["bk-wa"].focus({preventScroll:true})},50)}
+function open(svc,mode,type){build();lastF=document.activeElement;S.step=1;S.saved=0;S.svc=svc||null;S.mode=svc&&mode!=="general"?"fixed":"general";S.type=svc?kType(svc):(type||"g");if(svc&&svc.k==="v"&&mode==="general")S.type="g";
  render();root.classList.remove("on");root.removeAttribute("aria-hidden");root.style.visibility="visible";void root.offsetWidth;root.classList.add("on");d.classList.add("bk-lock");
  setTimeout(function(){dlg.focus({preventScroll:true})},40)}
 function close(){if(!root||!root.classList.contains("on"))return;root.classList.remove("on");root.setAttribute("aria-hidden","true");d.classList.remove("bk-lock");
