@@ -12,7 +12,7 @@ en:{title:"Book with Sharm Stay",sub:"Tell us a few details. We prepare your Wha
  grpP:"Spa programs",grpS:"Massage and treatments",
  price:"Price",dur:"Duration",name:"Guest name",phone:"WhatsApp number",hotel:"Hotel name",date:"Preferred date",adults:"Adults",children:"Children",room:"Room number (optional)",req:"Special requests (optional)",
  eName:"Please enter your name.",ePhone:"Please add your WhatsApp number, with the country code.",eHotel:"Please enter your hotel.",eDate:"Please choose a date.",ePast:"Please choose today or a later date.",
- submit:"Review my request",rt:"Your request is ready",rn:"Nothing is sent yet. WhatsApp opens with this message, and you press Send yourself.",go:"Continue to WhatsApp",again:"Open WhatsApp again",edit:"Edit details",copy:"Copy message",copied:"Message copied",
+ submit:"Review my request",rt:"Your request is ready",rn:"Request saved. WhatsApp opens with this message, and you press Send yourself.",fine:"This sends your request to Sharm Stay. We may contact you on the number you gave.",go:"Continue to WhatsApp",again:"Open WhatsApp again",edit:"Edit details",copy:"Copy message",copied:"Message copied",
  opened:"WhatsApp is opening. Review the message and press Send there.",chg:"Change service",close:"Close",direct:"Prefer to chat first? Open WhatsApp directly",book:"Book",spaNote:"Free hotel transportation. Pay on arrival at the spa, no online payment.",beautyNote:"Transfer is free when you also book a spa treatment, $10 per car for a beauty-only visit. Pay on arrival at the spa.",
  extras:"Optional extras",minus:"Fewer",plus:"More",tier:"Option",transfer:"Transfer",trCar:"Small car (round trip)",trVan:"HiAce (round trip)",trBeauty:"Beauty visit transfer (free with any spa treatment)",total:"Total",totalNote:"Confirmed on WhatsApp before you pay.",childNote:"Children are confirmed on WhatsApp.",noTotal:"Confirmed on WhatsApp",perVehicle:"per vehicle"},
 ru:{title:"Забронировать в Sharm Stay",sub:"Оставьте несколько данных. Мы подготовим сообщение для WhatsApp, вы проверите его и сами нажмёте «Отправить».",
@@ -22,7 +22,7 @@ ru:{title:"Забронировать в Sharm Stay",sub:"Оставьте не�
  grpP:"Спа-программы",grpS:"Массаж и процедуры",
  price:"Цена",dur:"Длительность",name:"Имя гостя",phone:"Номер WhatsApp",hotel:"Название отеля",date:"Желаемая дата",adults:"Взрослые",children:"Дети",room:"Номер комнаты (по желанию)",req:"Особые пожелания (по желанию)",
  eName:"Укажите, пожалуйста, ваше имя.",ePhone:"Укажите номер WhatsApp с кодом страны.",eHotel:"Укажите, пожалуйста, отель.",eDate:"Выберите дату.",ePast:"Выберите сегодняшнюю или более позднюю дату.",
- submit:"Проверить заявку",rt:"Ваша заявка готова",rn:"Пока ничего не отправлено. Откроется WhatsApp с этим сообщением, а «Отправить» вы нажмёте сами.",go:"Перейти в WhatsApp",again:"Открыть WhatsApp снова",edit:"Изменить данные",copy:"Скопировать текст",copied:"Текст скопирован",
+ submit:"Проверить заявку",rt:"Ваша заявка готова",rn:"Заявка сохранена. Откроется WhatsApp с этим сообщением, а «Отправить» вы нажмёте сами.",fine:"Кнопка отправляет заявку в Sharm Stay. Мы можем связаться с вами по указанному номеру.",go:"Перейти в WhatsApp",again:"Открыть WhatsApp снова",edit:"Изменить данные",copy:"Скопировать текст",copied:"Текст скопирован",
  opened:"WhatsApp открывается. Проверьте сообщение и нажмите «Отправить» там.",chg:"Выбрать другую услугу",close:"Закрыть",direct:"Хотите сначала написать? Открыть WhatsApp",book:"Забронировать",spaNote:"Бесплатный трансфер из отеля. Оплата на месте в спа, без онлайн-оплаты.",beautyNote:"Трансфер бесплатный, если вы также берёте спа-процедуру; $10 за машину, если визит только на красоту. Оплата на месте в спа.",
  extras:"Дополнительно",minus:"Меньше",plus:"Больше",tier:"Вариант",transfer:"Трансфер",trCar:"Малый автомобиль (туда и обратно)",trVan:"HiAce (туда и обратно)",trBeauty:"Трансфер на визит красоты (бесплатно с любой спа-процедурой)",total:"Итого",totalNote:"Подтвердим в WhatsApp до оплаты.",childNote:"Стоимость для детей подтвердим в WhatsApp.",noTotal:"Уточняется в WhatsApp",perVehicle:"за автомобиль"},
 ar:{title:"احجز مع شرم ستاي",sub:"اكتب لنا بعض التفاصيل. نجهّز لك رسالة واتساب، وتراجعها وتضغط إرسال بنفسك.",
@@ -32,7 +32,7 @@ ar:{title:"احجز مع شرم ستاي",sub:"اكتب لنا بعض التفا
  grpP:"برامج السبا",grpS:"المساج والجلسات",
  price:"السعر",dur:"المدة",name:"اسم الضيف",phone:"رقم واتساب",hotel:"اسم الفندق",date:"التاريخ المفضل",adults:"البالغون",children:"الأطفال",room:"رقم الغرفة (اختياري)",req:"طلبات خاصة (اختياري)",
  eName:"من فضلك اكتب اسمك.",ePhone:"من فضلك اكتب رقم واتساب مع كود الدولة.",eHotel:"من فضلك اكتب اسم الفندق.",eDate:"من فضلك اختر التاريخ.",ePast:"اختر تاريخ اليوم أو ما بعده.",
- submit:"مراجعة الطلب",rt:"طلبك جاهز",rn:"لم يُرسل أي شيء بعد. يفتح واتساب بهذه الرسالة وتضغط أنت إرسال.",go:"متابعة إلى واتساب",again:"افتح واتساب مرة أخرى",edit:"تعديل البيانات",copy:"نسخ الرسالة",copied:"تم نسخ الرسالة",
+ submit:"مراجعة الطلب",rt:"طلبك جاهز",rn:"تم حفظ طلبك. يفتح واتساب بهذه الرسالة وتضغط أنت إرسال.",fine:"الزر يرسل طلبك إلى شرم ستاي، وقد نتواصل معك على الرقم الذي كتبته.",go:"متابعة إلى واتساب",again:"افتح واتساب مرة أخرى",edit:"تعديل البيانات",copy:"نسخ الرسالة",copied:"تم نسخ الرسالة",
  opened:"جارٍ فتح واتساب. راجع الرسالة واضغط إرسال هناك.",chg:"تغيير الخدمة",close:"إغلاق",direct:"تفضّل المحادثة أولاً؟ افتح واتساب مباشرة",book:"احجز",spaNote:"مواصلات الفندق مجانية. الدفع عند الوصول في السبا، من غير دفع أونلاين.",beautyNote:"التوصيل مجاني لو حجزت جلسة سبا كمان، و10$ للعربية لو الزيارة بيوتي بس. الدفع في السبا.",
  extras:"إضافات اختيارية",minus:"أقل",plus:"أكثر",tier:"الخيار",transfer:"التوصيل",trCar:"عربية صغيرة (ذهاب وعودة)",trVan:"هاي إس (ذهاب وعودة)",trBeauty:"توصيل زيارة بيوتي (مجاناً مع أي جلسة سبا)",total:"الإجمالي",totalNote:"بنأكده على واتساب قبل الدفع.",childNote:"سعر الأطفال بنأكده على واتساب.",noTotal:"بيتأكد على واتساب",perVehicle:"للعربية"}};
 /* message templates */
@@ -85,7 +85,7 @@ function build(){if(built)return;built=true;
  '<div class="bk-f" id="f-xfer" hidden><span class="bk-lbl" id="l-xfer"></span><div class="bk-adds" id="bk-xfers"></div></div>'+
  '<label class="bk-f"><span id="l-room"></span><input id="i-room" type="text" autocomplete="off" inputmode="text"></label>'+
  '<label class="bk-f"><span id="l-req"></span><textarea id="i-req" rows="3"></textarea></label>'+
- '<div class="bk-foot"><div class="bk-sum" id="bk-sum" hidden><span id="l-sum"></span><b id="v-sum"></b><small id="n-sum"></small></div><button type="submit" class="bk-go" id="bk-sub-btn"></button><button type="button" class="bk-alt" id="bk-direct"></button></div></form>'+
+ '<div class="bk-foot"><div class="bk-sum" id="bk-sum" hidden><span id="l-sum"></span><b id="v-sum"></b><small id="n-sum"></small></div><button type="submit" class="bk-go" id="bk-sub-btn"></button><button type="button" class="bk-alt" id="bk-direct"></button><p class="bk-note bk-fine" id="bk-fine"></p></div></form>'+
  '<section class="bk-rev" id="bk-rev" hidden><p class="bk-note" id="bk-rn"></p><pre class="bk-msg" id="bk-msg"></pre>'+
  '<div class="bk-foot"><a class="bk-go" id="bk-wa" target="_blank" rel="noopener"></a><button type="button" class="bk-alt" id="bk-copy"></button><button type="button" class="bk-alt" id="bk-edit"></button><p class="bk-ok" id="bk-ok" hidden></p></div></section>'+
  '<div class="bk-live" id="bk-live" aria-live="polite"></div></div></div>';
@@ -140,7 +140,7 @@ function render(keep){var l=lang(),T=TX[l];root.setAttribute("dir",l==="ar"?"rtl
    sel.innerHTML=h;sel.value=svc?svc.id:""}}
  /* labels */
  el["l-name"].textContent=T.name;el["l-phone"].textContent=T.phone;el["l-hotel"].textContent=T.hotel;el["l-date"].textContent=T.date;el["l-ad"].textContent=T.adults;el["l-ch"].textContent=T.children;el["l-room"].textContent=T.room;el["l-req"].textContent=T.req;
- el["e-name"].textContent=T.eName;el["e-hotel"].textContent=T.eHotel;el["bk-sub-btn"].textContent=T.submit;el["bk-direct"].textContent=T.direct;
+ el["e-name"].textContent=T.eName;el["e-hotel"].textContent=T.eHotel;el["bk-sub-btn"].textContent=T.submit;el["bk-direct"].textContent=T.direct;el["bk-fine"].textContent=T.fine;
  el["bk-rn"].textContent=T.rn;el["bk-copy"].textContent=T.copy;el["bk-edit"].textContent=T.edit;el["bk-wa"].innerHTML=waIcon()+'<span> '+esc(T.go)+'</span>';el["bk-ok"].hidden=true;
  el["i-date"].min=today();["name","phone","hotel","date","room","req"].forEach(function(k){el["i-"+k].value=S.v[k]});
  el["bk-x"]=root.querySelector(".bk-x");el["bk-x"].setAttribute("aria-label",T.close);
