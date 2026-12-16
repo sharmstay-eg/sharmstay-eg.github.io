@@ -23,6 +23,9 @@
 *{box-sizing:border-box;margin:0}
 body{min-height:100vh;min-height:100dvh;background:#141E1F;color:#F4ECDC;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;justify-content:center;padding:32px 18px}
 main{width:100%;max-width:480px}
+.langs{display:flex;justify-content:center;gap:8px;margin:0 0 16px}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:46px;min-height:34px;padding:0 10px;border-radius:999px;border:1px solid #4A4A44;color:#B9B5AA;font-size:13px;font-weight:600;text-decoration:none}
+.langs a[aria-current="true"]{border-color:#D8BC82;color:#F6E7C4;background:rgba(216,188,130,.14)}
 .logo{width:150px;height:auto;display:block;margin:0 auto 18px}
 h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:27px;line-height:1.2;color:#D8BC82;letter-spacing:.3px;text-align:center}
 p.sub{margin:10px 0 26px;color:#B9B5AA;font-size:15px;line-height:1.55;text-align:center}
@@ -41,9 +44,11 @@ p.note{color:#8F8B80;font-size:13px;line-height:1.5;text-align:center;margin:0 0
 footer{margin-top:26px;text-align:center;color:#8F8B80;font-size:13px;line-height:1.7}
 footer a{color:#B9B5AA;text-decoration:none;border-bottom:1px solid rgba(185,181,170,.35)}
 </style>
+<script>(function(){try{if(sessionStorage.getItem('ss-review-lang'))return}catch(e){}var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('ru')===0){location.replace('/ru/review/');return}if(l.indexOf('ar')===0){location.replace('/ar/review/')}})();</script>
 </head>
 <body>
 <main>
+<nav class="langs" aria-label="Language"><a href="/review/" hreflang="en" data-l="en" aria-current="true">EN</a><a href="/ru/review/" hreflang="ru" data-l="ru">RU</a><a href="/ar/review/" hreflang="ar" data-l="ar">العربية</a></nav>
 <img class="logo" src="/assets/brand/sharmstay-lockup-gold-on-green.png" alt="Sharm Stay" width="150" height="142">
 <h1>How did we do?</h1>
 <p class="sub">Two quick questions, then the review link. It takes a minute.</p>
@@ -67,6 +72,7 @@ footer a{color:#B9B5AA;text-decoration:none;border-bottom:1px solid rgba(185,181
 </footer>
 </main>
 <script>
+document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem('ss-review-lang',a.getAttribute('data-l'))}catch(e){}})});
 document.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
 var q=b.getAttribute('data-q');
 document.querySelectorAll('.opt[data-q="'+q+'"]').forEach(function(o){o.setAttribute('aria-pressed', o===b ? 'true':'false')});
