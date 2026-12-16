@@ -12,7 +12,7 @@ en:{title:"Book with Sharm Stay",sub:"Tell us a few details. We prepare your Wha
  grpP:"Spa programs",grpS:"Massage and treatments",
  price:"Price",dur:"Duration",name:"Guest name",phone:"WhatsApp number",hotel:"Hotel name",date:"Preferred date",adults:"Adults",children:"Children",room:"Room number (optional)",req:"Special requests (optional)",
  eName:"Please enter your name.",ePhone:"Please add your WhatsApp number, with the country code.",eHotel:"Please enter your hotel.",eDate:"Please choose a date.",ePast:"Please choose today or a later date.",
- submit:"Review my request",rt:"Your request is ready",rn:"Request saved. WhatsApp opens with this message, and you press Send yourself.",fine:"This sends your request to Sharm Stay. We may contact you on the number you gave.",go:"Continue to WhatsApp",again:"Open WhatsApp again",edit:"Edit details",copy:"Copy message",copied:"Message copied",
+ submit:"Review my request",rt:"Your request is ready",rn:"WhatsApp opens with this message. Press Send there if you want to send it.",saving:"Saving your request…",saved:"Request saved. Reference: ",saveFailed:"We could not confirm that your request was saved. Try again or send it on WhatsApp.",retry:"Try saving again",edited:"Your original request was saved. Send any changes on WhatsApp.",fine:"This sends your request to Sharm Stay. We may contact you on the number you gave.",go:"Continue to WhatsApp",again:"Open WhatsApp again",edit:"Edit details",copy:"Copy message",copied:"Message copied",
  opened:"WhatsApp is opening. Review the message and press Send there.",chg:"Change service",close:"Close",direct:"Prefer to chat first? Open WhatsApp directly",book:"Book",spaNote:"Free hotel transportation. Pay on arrival at the spa, no online payment.",beautyNote:"Transfer is free when you also book a spa treatment, $10 per car for a beauty-only visit. Pay on arrival at the spa.",
  extras:"Optional extras",minus:"Fewer",plus:"More",tier:"Option",transfer:"Transfer",trCar:"Small car (round trip)",trVan:"HiAce (round trip)",trBeauty:"Beauty visit transfer (free with any spa treatment)",total:"Total",totalNote:"Confirmed on WhatsApp before you pay.",childNote:"Children are confirmed on WhatsApp.",noTotal:"Confirmed on WhatsApp",perVehicle:"per vehicle"},
 ru:{title:"Забронировать в Sharm Stay",sub:"Оставьте несколько данных. Мы подготовим сообщение для WhatsApp, вы проверите его и сами нажмёте «Отправить».",
@@ -22,7 +22,7 @@ ru:{title:"Забронировать в Sharm Stay",sub:"Оставьте не�
  grpP:"Спа-программы",grpS:"Массаж и процедуры",
  price:"Цена",dur:"Длительность",name:"Имя гостя",phone:"Номер WhatsApp",hotel:"Название отеля",date:"Желаемая дата",adults:"Взрослые",children:"Дети",room:"Номер комнаты (по желанию)",req:"Особые пожелания (по желанию)",
  eName:"Укажите, пожалуйста, ваше имя.",ePhone:"Укажите номер WhatsApp с кодом страны.",eHotel:"Укажите, пожалуйста, отель.",eDate:"Выберите дату.",ePast:"Выберите сегодняшнюю или более позднюю дату.",
- submit:"Проверить заявку",rt:"Ваша заявка готова",rn:"Заявка сохранена. Откроется WhatsApp с этим сообщением, а «Отправить» вы нажмёте сами.",fine:"Кнопка отправляет заявку в Sharm Stay. Мы можем связаться с вами по указанному номеру.",go:"Перейти в WhatsApp",again:"Открыть WhatsApp снова",edit:"Изменить данные",copy:"Скопировать текст",copied:"Текст скопирован",
+ submit:"Проверить заявку",rt:"Ваша заявка готова",rn:"Это сообщение откроется в WhatsApp. Если хотите его отправить, нажмите «Отправить» там.",saving:"Сохраняем заявку…",saved:"Заявка сохранена. Номер: ",saveFailed:"Не удалось подтвердить, что заявка сохранена. Попробуйте ещё раз или отправьте её в WhatsApp.",retry:"Попробовать сохранить ещё раз",edited:"Исходная заявка сохранена. Отправьте изменения в WhatsApp.",fine:"Кнопка отправляет заявку в Sharm Stay. Мы можем связаться с вами по указанному номеру.",go:"Перейти в WhatsApp",again:"Открыть WhatsApp снова",edit:"Изменить данные",copy:"Скопировать текст",copied:"Текст скопирован",
  opened:"WhatsApp открывается. Проверьте сообщение и нажмите «Отправить» там.",chg:"Выбрать другую услугу",close:"Закрыть",direct:"Хотите сначала написать? Открыть WhatsApp",book:"Забронировать",spaNote:"Бесплатный трансфер из отеля. Оплата на месте в спа, без онлайн-оплаты.",beautyNote:"Трансфер бесплатный, если вы также берёте спа-процедуру; $10 за машину, если визит только на красоту. Оплата на месте в спа.",
  extras:"Дополнительно",minus:"Меньше",plus:"Больше",tier:"Вариант",transfer:"Трансфер",trCar:"Малый автомобиль (туда и обратно)",trVan:"HiAce (туда и обратно)",trBeauty:"Трансфер на визит красоты (бесплатно с любой спа-процедурой)",total:"Итого",totalNote:"Подтвердим в WhatsApp до оплаты.",childNote:"Стоимость для детей подтвердим в WhatsApp.",noTotal:"Уточняется в WhatsApp",perVehicle:"за автомобиль"},
 ar:{title:"احجز مع شرم ستاي",sub:"اكتب لنا بعض التفاصيل. نجهّز لك رسالة واتساب، وتراجعها وتضغط إرسال بنفسك.",
@@ -32,7 +32,7 @@ ar:{title:"احجز مع شرم ستاي",sub:"اكتب لنا بعض التفا
  grpP:"برامج السبا",grpS:"المساج والجلسات",
  price:"السعر",dur:"المدة",name:"اسم الضيف",phone:"رقم واتساب",hotel:"اسم الفندق",date:"التاريخ المفضل",adults:"البالغون",children:"الأطفال",room:"رقم الغرفة (اختياري)",req:"طلبات خاصة (اختياري)",
  eName:"من فضلك اكتب اسمك.",ePhone:"من فضلك اكتب رقم واتساب مع كود الدولة.",eHotel:"من فضلك اكتب اسم الفندق.",eDate:"من فضلك اختر التاريخ.",ePast:"اختر تاريخ اليوم أو ما بعده.",
- submit:"مراجعة الطلب",rt:"طلبك جاهز",rn:"تم حفظ طلبك. يفتح واتساب بهذه الرسالة وتضغط أنت إرسال.",fine:"الزر يرسل طلبك إلى شرم ستاي، وقد نتواصل معك على الرقم الذي كتبته.",go:"متابعة إلى واتساب",again:"افتح واتساب مرة أخرى",edit:"تعديل البيانات",copy:"نسخ الرسالة",copied:"تم نسخ الرسالة",
+ submit:"مراجعة الطلب",rt:"طلبك جاهز",rn:"الرسالة دي هتفتح في واتساب. لو حابب تبعتها، اضغط إرسال هناك.",saving:"بنحفظ طلبك…",saved:"تم حفظ طلبك. رقم الطلب: ",saveFailed:"ماقدرناش نأكد إن طلبك اتحفظ. جرّب تاني أو ابعته على واتساب.",retry:"جرّب الحفظ تاني",edited:"طلبك الأصلي اتحفظ. ابعت أي تعديلات على واتساب.",fine:"الزر يرسل طلبك إلى شرم ستاي، وقد نتواصل معك على الرقم الذي كتبته.",go:"متابعة إلى واتساب",again:"افتح واتساب مرة أخرى",edit:"تعديل البيانات",copy:"نسخ الرسالة",copied:"تم نسخ الرسالة",
  opened:"جارٍ فتح واتساب. راجع الرسالة واضغط إرسال هناك.",chg:"تغيير الخدمة",close:"إغلاق",direct:"تفضّل المحادثة أولاً؟ افتح واتساب مباشرة",book:"احجز",spaNote:"مواصلات الفندق مجانية. الدفع عند الوصول في السبا، من غير دفع أونلاين.",beautyNote:"التوصيل مجاني لو حجزت جلسة سبا كمان، و10$ للعربية لو الزيارة بيوتي بس. الدفع في السبا.",
  extras:"إضافات اختيارية",minus:"أقل",plus:"أكثر",tier:"الخيار",transfer:"التوصيل",trCar:"عربية صغيرة (ذهاب وعودة)",trVan:"هاي إس (ذهاب وعودة)",trBeauty:"توصيل زيارة بيوتي (مجاناً مع أي جلسة سبا)",total:"الإجمالي",totalNote:"بنأكده على واتساب قبل الدفع.",childNote:"سعر الأطفال بنأكده على واتساب.",noTotal:"بيتأكد على واتساب",perVehicle:"للعربية"}};
 /* message templates */
@@ -65,6 +65,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;
 var SS_ONLINE_PAY=false;
 var S={svc:null,mode:"fixed",type:"g",step:1,v:{name:"",phone:"",hotel:"",date:"",adults:2,children:0,room:"",req:"",addons:{},tier:"",tr:""}};
 var root,dlg,el={},lastF=null,built=false,openedOnce=false;
+var save={status:"idle",ref:"",payload:"",job:0};
 function waIcon(){var s=document.querySelector("#h-wa svg");return s?s.outerHTML:""}
 function build(){if(built)return;built=true;
  root=document.createElement("div");root.className="bk";root.setAttribute("aria-hidden","true");
@@ -86,7 +87,7 @@ function build(){if(built)return;built=true;
  '<label class="bk-f"><span id="l-room"></span><input id="i-room" type="text" autocomplete="off" inputmode="text"></label>'+
  '<label class="bk-f"><span id="l-req"></span><textarea id="i-req" rows="3"></textarea></label>'+
  '<div class="bk-foot"><div class="bk-sum" id="bk-sum" hidden><span id="l-sum"></span><b id="v-sum"></b><small id="n-sum"></small></div><button type="submit" class="bk-go" id="bk-sub-btn"></button><button type="button" class="bk-alt" id="bk-direct"></button><p class="bk-note bk-fine" id="bk-fine"></p></div></form>'+
- '<section class="bk-rev" id="bk-rev" hidden><p class="bk-note" id="bk-rn"></p><pre class="bk-msg" id="bk-msg"></pre>'+
+ '<section class="bk-rev" id="bk-rev" hidden><p class="bk-note" id="bk-save" role="status"></p><button type="button" id="bk-retry" class="bk-alt" hidden></button><p class="bk-note" id="bk-rn"></p><pre class="bk-msg" id="bk-msg"></pre>'+
  '<div class="bk-foot"><a class="bk-go" id="bk-wa" target="_blank" rel="noopener"></a><button type="button" class="bk-alt" id="bk-copy"></button><button type="button" class="bk-alt" id="bk-edit"></button><p class="bk-ok" id="bk-ok" hidden></p></div></section>'+
  '<div class="bk-live" id="bk-live" aria-live="polite"></div></div></div>';
  document.body.appendChild(root);dlg=root.querySelector(".bk-dlg");
@@ -99,7 +100,8 @@ function build(){if(built)return;built=true;
  el["ad-m"].onclick=function(){S.v.adults=Math.max(1,S.v.adults-1);counts()};el["ad-p"].onclick=function(){S.v.adults=Math.min(30,S.v.adults+1);counts()};
  el["ch-m"].onclick=function(){S.v.children=Math.max(0,S.v.children-1);counts()};el["ch-p"].onclick=function(){S.v.children=Math.min(20,S.v.children+1);counts()};
  el["bk-form"].addEventListener("submit",function(e){e.preventDefault();submit()});
- el["bk-edit"].onclick=function(){S.step=1;render()};
+ el["bk-edit"].onclick=function(){if(save.status==="sending")return;S.step=1;render()};
+ el["bk-retry"].onclick=function(){if(save.status==="failed")saveReq()};
  el["bk-wa"].addEventListener("click",function(){el["bk-ok"].hidden=false;el["bk-ok"].textContent=TX[lang()].opened;el["bk-wa"].lastChild.textContent=" "+TX[lang()].again;el["bk-live"].textContent=TX[lang()].opened});
  el["bk-copy"].onclick=function(){var m=message();var done=function(){el["bk-ok"].hidden=false;el["bk-ok"].textContent=TX[lang()].copied};
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(m).then(done,function(){fallbackCopy(m);done()});else{fallbackCopy(m);done()}};
@@ -181,7 +183,7 @@ function render(keep){var l=lang(),T=TX[l];root.setAttribute("dir",l==="ar"?"rtl
  updateTotal();
  el["bk-form"].hidden=S.step!==1;el["bk-rev"].hidden=S.step!==2;
  if(SS_ONLINE_PAY){/* "pay online in full" option renders here when enabled; intentionally inert while the switch is off */}
- if(S.step===2){var m3=message();el["bk-msg"].textContent=m3;el["bk-msg"].setAttribute("dir",l==="ar"?"rtl":"ltr");el["bk-wa"].href="https://wa.me/"+NUM+"?text="+encodeURIComponent(m3);el["bk-ttl"].textContent=T.rt;el["bk-kick"].textContent=svc?pick(svc.n,l):T.k.g;el["bk-meta"].hidden=true;el["bk-sub"].hidden=true;el["bk-chg"].hidden=true}
+ if(S.step===2){renderSave();var m3=message();el["bk-msg"].textContent=m3;el["bk-msg"].setAttribute("dir",l==="ar"?"rtl":"ltr");el["bk-wa"].href="https://wa.me/"+NUM+"?text="+encodeURIComponent(m3);el["bk-ttl"].textContent=T.rt;el["bk-kick"].textContent=svc?pick(svc.n,l):T.k.g;el["bk-meta"].hidden=true;el["bk-sub"].hidden=true;el["bk-chg"].hidden=true}
 }
 function tierOf(){var svc=S.svc;if(!svc||!svc.ts)return null;for(var i=0;i<svc.ts.length;i++)if(svc.ts[i].id===S.v.tier)return svc.ts[i];return null}
 function unitOf(){var svc=S.svc;if(!svc)return null;var t=tierOf();if(t){if(typeof t.amt!=="number")return null;return {amt:t.amt,camt:t.camt,u:t.u||"p"}};
@@ -220,18 +222,37 @@ function message(){var l=lang(),M=MT[l],v=S.v,svc=S.svc,L=[],gen=S.mode==="gener
  L.push("",gen?M.closeG:M.close,"",M.thanks,"",M.page+": "+ORIGIN+location.pathname,M.ref+": "+(window.SRC||"Website"),"https://sharmstayeg.com/");return L.join("\n")}
 function directLink(){var l=lang(),svc=S.svc,GR=window.GR||{en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};
  var t=(GR[l]||GR.en)+(svc?"\n"+MT[l].lab[svc.k]+": "+pick(svc.n,l):"")+"\n"+MT[l].page+": "+ORIGIN+location.pathname+"\nRef: "+(window.SRC||"Website")+"\nhttps://sharmstayeg.com/";return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
-function saveReq(){if(S.saved)return;S.saved=1;
- try{var v=S.v,svc=S.svc,lg=lang(),t=tierOf();
+function requestBody(){var v=S.v,svc=S.svc,lg=lang(),t=tierOf();
   var svcType=svc?(svc.k==="t"?"transfer":(svc.k==="p"||svc.k==="s")?"spa":"experience"):(S.type==="t"?"transfer":S.type==="s"?"spa":S.type==="e"?"experience":"other");
   var bits=[];if(svc)bits.push("Service: "+pick(svc.n,lg));if(t)bits.push("Option: "+pick(t.n,lg));
   if(S.v.tr)bits.push("Transfer: "+(S.v.tr==="van"?"HiAce":"Small car"));
   var ex=[];(svc&&svc.a?svc.a:[]).forEach(function(x){if(v.addons&&v.addons[x.id])ex.push(pick(x.n,lg))});if(ex.length)bits.push("Extras: "+ex.join(", "));
   if(v.req.trim())bits.push(v.req.trim());
-  var body={p_name:v.name,p_whatsapp:(v.phone||null),p_hotel:v.hotel||null,p_date:v.date||null,p_time:null,
+  return {p_name:v.name,p_whatsapp:(v.phone||null),p_hotel:v.hotel||null,p_date:v.date||null,p_time:null,
    p_guests:(+v.adults||1),p_service:svcType,p_notes:bits.join(" · ").slice(0,1000)||null,
    p_lang:lg,p_hp:"",p_pickup:null,p_room:v.room||null,p_children:(+v.children||0)};
-  fetch(SAVE_URL,{method:"POST",headers:{"Content-Type":"application/json",apikey:SAVE_KEY,Authorization:"Bearer "+SAVE_KEY},body:JSON.stringify(body)}).catch(function(){});
- }catch(e){}}
+}
+function renderSave(){var T=TX[lang()],state=save.status;
+ el["bk-save"].textContent=state==="sending"?T.saving:state==="failed"?T.saveFailed:state==="saved"?T.saved+save.ref:state==="edited"?T.edited:"";
+ el["bk-save"].dir="auto";
+ el["bk-retry"].textContent=T.retry;el["bk-retry"].hidden=state!=="failed";
+ el["bk-edit"].disabled=state==="sending";
+}
+async function saveReq(){if(save.status==="sending")return;
+ var payload=JSON.stringify(requestBody());
+ if(save.ref){save.status=save.payload===payload?"saved":"edited";renderSave();return}
+ var job=++save.job;save.status="sending";renderSave();
+ var ac=typeof AbortController==="function"?new AbortController():null;
+ var timer=setTimeout(function(){if(save.job!==job||save.status!=="sending")return;++save.job;if(ac)ac.abort();save.status="failed";renderSave()},15000);
+ try{
+  var response=await fetch(SAVE_URL,{method:"POST",headers:{"Content-Type":"application/json",apikey:SAVE_KEY,Authorization:"Bearer "+SAVE_KEY},body:payload,signal:ac?ac.signal:undefined});
+  if(!response.ok)throw new Error("Request not saved");
+  var ref=await response.json();
+  if(typeof ref!=="string"||!/^SS-[0-9]{4}-[0-9]+$/.test(ref))throw new Error("Missing booking reference");
+  if(save.job===job){save.ref=ref;save.payload=payload;save.status="saved";renderSave()}
+ }catch(e){if(save.job===job){save.status="failed";renderSave()}}
+ finally{clearTimeout(timer)}
+}
 function submit(){var l=lang(),T=TX[l],v=S.v,bad=null,full=needsFull();
  function mark(k,ok){var f=el["f-"+k],i=el["i-"+k];if(!ok){f.classList.add("bad");i.setAttribute("aria-invalid","true");if(!bad)bad=i}else{f.classList.remove("bad");i.removeAttribute("aria-invalid")}}
  mark("name",!!v.name.trim());
@@ -239,8 +260,8 @@ function submit(){var l=lang(),T=TX[l],v=S.v,bad=null,full=needsFull();
  if(full){mark("hotel",!!v.hotel.trim());var okd=!!v.date;var pastD=okd&&v.date<today();el["e-date"].textContent=!okd?T.eDate:T.ePast;mark("date",okd&&!pastD)}
  else{mark("hotel",true);mark("date",true)}
  if(bad){bad.focus();bad.scrollIntoView({block:"center"});el["bk-live"].textContent=bad.parentNode.querySelector(".bk-e").textContent;return}
- saveReq();S.step=2;render();var sc=root.querySelector(".bk-scroll");sc.scrollTop=0;setTimeout(function(){el["bk-wa"].focus({preventScroll:true})},50)}
-function open(svc,mode,type){build();lastF=document.activeElement;S.step=1;S.saved=0;S.svc=svc||null;S.mode=svc&&mode!=="general"?"fixed":"general";S.type=svc?kType(svc):(type||"g");if(svc&&svc.k==="v"&&mode==="general")S.type="g";
+ S.step=2;render();saveReq();var sc=root.querySelector(".bk-scroll");sc.scrollTop=0;setTimeout(function(){el["bk-wa"].focus({preventScroll:true})},50)}
+function open(svc,mode,type){build();if(save.status==="sending"){root.classList.add("on");root.removeAttribute("aria-hidden");root.style.visibility="visible";d.classList.add("bk-lock");dlg.focus();return}lastF=document.activeElement;S.step=1;save={status:"idle",ref:"",payload:"",job:save.job+1};S.svc=svc||null;S.mode=svc&&mode!=="general"?"fixed":"general";S.type=svc?kType(svc):(type||"g");if(svc&&svc.k==="v"&&mode==="general")S.type="g";
  render();root.classList.remove("on");root.removeAttribute("aria-hidden");root.style.visibility="visible";void root.offsetWidth;root.classList.add("on");d.classList.add("bk-lock");
  setTimeout(function(){dlg.focus({preventScroll:true})},40)}
 function close(){if(!root||!root.classList.contains("on"))return;root.classList.remove("on");root.setAttribute("aria-hidden","true");d.classList.remove("bk-lock");
