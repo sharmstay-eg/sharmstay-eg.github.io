@@ -117,7 +117,11 @@ fieldset{border:0;padding:0;margin:0}legend{font-size:14px;color:#cfc4ac;margin-
 <meta property="og:site_name" content="Sharm Stay">
 <meta property="og:image" content="https://sharmstayeg.com/assets/og/home-brand.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="ar_EG"><meta property="og:image:alt" content="Sharm Stay: transfers, trips and spa in Sharm El Sheikh"><meta name="twitter:title" content="Sharm Stay: transfers, trips and spa in Sharm El Sheikh"><meta name="twitter:description" content="Airport transfers, Red Sea boat trips, desert safaris, Dahab, Cairo and spa days in Sharm El Sheikh. Book on WhatsApp in English, Russian or Arabic."><meta name="twitter:image:alt" content="Sharm Stay: transfers, trips and spa in Sharm El Sheikh"><meta name="twitter:image" content="https://sharmstayeg.com/assets/og/home-brand.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/d/book.css"><link rel="canonical" href="https://sharmstayeg.com/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon-192.png"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png"><style>
+<link rel="stylesheet" href="/assets/d/book.css"><link rel="canonical" href="https://sharmstayeg.com/">
+<link rel="alternate" hreflang="en" href="https://sharmstayeg.com/">
+<link rel="alternate" hreflang="ru" href="https://sharmstayeg.com/ru/">
+<link rel="alternate" hreflang="ar" href="https://sharmstayeg.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://sharmstayeg.com/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon-192.png"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png"><style>
 /* V20 how payment works */
 .pay2 .pay-in{max-width:1120px;margin:0 auto}
 .pay2 .pay-kick{display:flex;align-items:center;gap:14px;margin:0 0 18px;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#8a6f3f}
@@ -994,4 +998,5 @@ var body={p_name:v("nm"),p_whatsapp:v("wa"),p_hotel:v("hotel")||null,p_date:v("d
 return fetch(URL_,{method:"POST",headers:{"Content-Type":"application/json",apikey:KEY,Authorization:"Bearer "+KEY},body:JSON.stringify(body)}).then(function(x){return x.json().catch(function(){return null}).then(function(j){return[x.ok,j]})}).then(function(a){if(a[0]){var ref=(typeof a[1]==="string"?a[1]:"");show(m.ok+ref,"ok");try{if(window.gtag)gtag("event","booking_saved",{reference:ref,service:body.p_service||"other",lang:k,form:"homepage"})}catch(e){}return{ok:true,ref:ref}}var e=(a[1]&&(a[1].message||""))||"";show(/invalid_phone/.test(e)?m.phone:/invalid_name/.test(e)?m.need:/invalid_date/.test(e)?m.date:/rate_limited/.test(e)?m.rate:m.fail,"er");return{ok:false,err:true}}).catch(function(){show(m.fail,"er");return{ok:false,err:true}})}
 window.SSSAVE=save;
 document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest("[data-send]");if(!b)return;var f=b.closest("form");if(!f)return;b.disabled=true;save(f).then(function(r){b.disabled=false;if(r.ok)f.reset()})})})();
-</script></body></html>
+</script><script src="/assets/lang.js" defer></script>
+</body></html>
