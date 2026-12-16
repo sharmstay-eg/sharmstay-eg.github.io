@@ -72,7 +72,7 @@ function build(){if(built)return;built=true;
  root.innerHTML='<div class="bk-bd" data-bkx></div><div class="bk-dlg" role="dialog" aria-modal="true" aria-labelledby="bk-ttl" tabindex="-1">'+
  '<button type="button" class="bk-x" data-bkx>&times;</button><div class="bk-scroll">'+
  '<header class="bk-hd"><p class="bk-kick" id="bk-kick"></p><h2 class="bk-ttl" id="bk-ttl"></h2><p class="bk-meta" id="bk-meta"></p><p class="bk-sub" id="bk-sub"></p><p class="bk-run" id="bk-run" aria-live="polite"></p><button type="button" class="bk-chg" id="bk-chg"></button></header>'+
- '<form class="bk-form" id="bk-form" novalidate>'+
+ '<form class="bk-form" id="bk-form" novalidate><input type="text" id="i-hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'+
  '<div class="bk-seg" id="bk-seg" role="group"></div>'+
  '<label class="bk-f" id="f-svc"><span id="l-svc"></span><select id="i-svc"></select></label>'+
  '<label class="bk-f" id="f-tier" hidden><span id="l-tier"></span><select id="i-tier"></select></label>'+
@@ -230,7 +230,7 @@ function requestBody(){var v=S.v,svc=S.svc,lg=lang(),t=tierOf();
   if(v.req.trim())bits.push(v.req.trim());
   return {p_name:v.name,p_whatsapp:(v.phone||null),p_hotel:v.hotel||null,p_date:v.date||null,p_time:null,
    p_guests:(+v.adults||1),p_service:svcType,p_notes:bits.join(" · ").slice(0,1000)||null,
-   p_lang:lg,p_hp:"",p_pickup:null,p_room:v.room||null,p_children:(+v.children||0)};
+   p_lang:lg,p_hp:((document.getElementById("i-hp")||{}).value||""),p_pickup:null,p_room:v.room||null,p_children:(+v.children||0)};
 }
 function renderSave(){var T=TX[lang()],state=save.status;
  el["bk-save"].textContent=state==="sending"?T.saving:state==="failed"?T.saveFailed:state==="saved"?T.saved+save.ref:state==="edited"?T.edited:"";
@@ -249,7 +249,7 @@ async function saveReq(){if(save.status==="sending")return;
   if(!response.ok)throw new Error("Request not saved");
   var ref=await response.json();
   if(typeof ref!=="string"||!/^SS-[0-9]{4}-[0-9]+$/.test(ref))throw new Error("Missing booking reference");
-  if(save.job===job){save.ref=ref;save.payload=payload;save.status="saved";renderSave()}
+  if(save.job===job){save.ref=ref;save.payload=payload;save.status="saved";renderSave();try{if(window.gtag)gtag("event","booking_saved",{reference:ref,service:requestBody().p_service||"other",lang:lang(),form:"popup"})}catch(e){}}
  }catch(e){if(save.job===job){save.status="failed";renderSave()}}
  finally{clearTimeout(timer)}
 }
