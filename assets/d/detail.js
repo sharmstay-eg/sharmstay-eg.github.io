@@ -58,8 +58,8 @@ h+='<section class="sec2" style="padding-top:0"><div class="wrap"><p class="kick
 h+='<section class="sec2" id="book" style="padding-top:0"><div class="wrap"><div class="book evb"><div><p class="kick">'+esc(t(P.loc))+'</p><h2>'+esc(t(P.name))+'</h2></div><dl><div><a class="cta wa" href="'+wa+'" target="_blank" rel="noopener">'+WA+esc(t(P.btn))+'</a></div></dl></div></div></section>';
 h+='</main><footer class="credits"><div class="wrap"><p><a href="/credits/">'+esc(ui("credits"))+'</a></p></div></footer>';
 document.getElementById("app").innerHTML=h;if(window.SSChip)priceChip();
-document.title=t(P.title);
-var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute("content",t(P.desc))}
+
+}
 function render(){var l=lang(),cta=P.type==="s"?"bookspa":P.type==="t"?"booktr":"book";
 d.setAttribute("dir",l==="ar"?"rtl":"ltr");b.className="dp "+l;
 if(P.type==="sm"){smPage(l);return}if(P.type==="a"){areaPage(l);return}
@@ -89,7 +89,7 @@ h+='</main><footer class="credits"><div class="wrap"><p><a href="/credits/">'+es
 h+='<div class="sticky"><div><b>'+esc(shortPrice())+'</b><small>'+esc(t(P.name))+'</small></div><a class="cta wa" data-bk="svc" href="'+(EV?waEv():waLink())+'" target="_blank" rel="noopener">'+esc(EV?E("arrange"):ui("sticky_from"))+'</a></div>';
 h+='<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" type="button" aria-label="'+ui("close")+'">×</button><button class="pv" type="button" aria-label="'+ui("prev")+'">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="'+ui("next")+'">›</button></div>';
 document.getElementById("app").innerHTML=h;if(window.SSChip)priceChip();
-document.title=t(P.name)+" | Sharm Stay";
+
 bindLb();initCar()}
 var ct=null;function initCar(){if(ct){clearInterval(ct);ct=null}var c=document.querySelector(".car");if(!c)return;var tk=c.querySelector(".trk"),ds=c.querySelectorAll(".dots i"),n=ds.length,rtl=d.getAttribute("dir")==="rtl",paused=false,vis=false,idx=0;
 function go(i){idx=(i+n)%n;var sl=tk.children[idx];var off=sl.offsetLeft-tk.offsetLeft;tk.scrollTo({left:rtl?-Math.abs(sl.offsetLeft-tk.children[0].offsetLeft):sl.offsetLeft-tk.children[0].offsetLeft,behavior:"smooth"})}
@@ -130,7 +130,7 @@ I.forEach(function(it){
 h+='</main><footer class="credits"><div class="wrap"><p><a href="/credits/">'+esc(ui("credits"))+'</a></p></div></footer>';
 h+='<div class="sticky"><div><b>'+esc(t(P.combo.price))+'</b><small>'+esc(t(P.combo.label))+'</small></div><a class="cta wa" data-bk="svc" data-bk-id="'+P.combo.id+'" href="'+waLink()+'" target="_blank" rel="noopener">'+esc(ui("bookspa"))+'</a></div>';
 document.getElementById("app").innerHTML=h;
-document.title=t(P.title);
-var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute("content",t(P.desc));
+
+
 }
 })();

@@ -5,3 +5,16 @@
 .foot .fl .lg-lock{display:inline-block;width:152px;height:144px;background-color:#C2AF8F;-webkit-mask-image:url(/assets/brand/sharmstay-lockup-onecolour.png);mask-image:url(/assets/brand/sharmstay-lockup-onecolour.png);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
 .top .lg{display:inline-flex;align-items:center;gap:.3em}
 .top .lg .lg-mk{display:block;flex:0 0 auto;width:1em;height:1.28em;background-color:currentColor;-webkit-mask-image:url(/assets/brand/sharmstay-mark-tight.png);mask-image:url(/assets/brand/sharmstay-mark-tight.png);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain}
+
+/* Site-wide footer links (added for crawlable internal links) */
+.ssf{border-top:1px solid rgba(180,154,112,.30);max-width:1100px;margin:48px auto 0;padding:22px 20px 44px;font-family:Manrope,sans-serif;font-size:13.5px;line-height:1.85;color:rgba(252,250,246,.70);text-align:center}
+.ssf nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin:0 0 10px}
+.ssf a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(180,154,112,.35)}
+.ssf a:hover,.ssf a:focus-visible{color:#C2AF8F}
+.ssf p{margin:4px 0}
+.ssf-ru,.ssf-ar{display:none}
+html[lang="ru"] .ssf-en,html[lang="ar"] .ssf-en{display:none}
+html[lang="ru"] .ssf-ru{display:block}
+html[lang="ar"] .ssf-ar{display:block}
+[data-theme="light"] .ssf{color:rgba(23,52,46,.72);border-top-color:rgba(23,52,46,.14)}
+[data-theme="light"] .ssf a:hover,[data-theme="light"] .ssf a:focus-visible{color:#8a7440}
