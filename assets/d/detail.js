@@ -8,7 +8,7 @@ var WA=D.wa;
 function t(o){return (o&&(o[lang()]||o.en))||""}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function ui(k){return U[k]?t(U[k]):k}
-var path="/"+(P.type==="a"?"areas":P.type)+"/"+P.slug+"/";
+var path=P?"/"+(P.type==="a"?"areas":P.type)+"/"+P.slug+"/":location.pathname;
 function waLink(){var l=lang(),m=GR[l]+"\n"+t(P.w)+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstayeg.com/";return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
 
 var EVS={exc:{en:"Not included",ru:"Не включено",ar:"غير مشمول"},daysl:{en:"Runs",ru:"Дни",ar:"أيام التشغيل"},pickupl:{en:"Pickup",ru:"Трансфер",ar:"الاستلام"},childl:{en:"Children",ru:"Дети",ar:"الأطفال"},arrange:{en:"Arrange My Evening",ru:"Организовать мой вечер",ar:"رتّبلي سهرتي"},
