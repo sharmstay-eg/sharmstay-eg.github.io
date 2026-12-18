@@ -97,8 +97,8 @@ function build(){if(built)return;built=true;
  el["i-svc"].addEventListener("change",function(){S.svc=find(el["i-svc"].value);S.v.tier="";S.v.tr="";S.v.addons={};render(true)});
  el["i-tier"].addEventListener("change",function(){S.v.tier=el["i-tier"].value;render(true)});
  ["name","phone","hotel","date","room","req"].forEach(function(k){el["i-"+k].addEventListener("input",function(){S.v[k]=el["i-"+k].value;var f=el["f-"+k];if(f&&f.classList.contains("bad")){f.classList.remove("bad");el["i-"+k].removeAttribute("aria-invalid")}})});
- el["ad-m"].onclick=function(){S.v.adults=Math.max(1,S.v.adults-1);counts()};el["ad-p"].onclick=function(){S.v.adults=Math.min(30,S.v.adults+1);counts()};
- el["ch-m"].onclick=function(){S.v.children=Math.max(0,S.v.children-1);counts()};el["ch-p"].onclick=function(){S.v.children=Math.min(20,S.v.children+1);counts()};
+ el["ad-m"].onclick=function(){S.v.adults=Math.max(1,S.v.adults-1);counts()};el["ad-p"].onclick=function(){S.v.adults=Math.min(100,S.v.adults+1);counts()};
+ el["ch-m"].onclick=function(){S.v.children=Math.max(0,S.v.children-1);counts()};el["ch-p"].onclick=function(){S.v.children=Math.min(100,S.v.children+1);counts()};
  el["bk-form"].addEventListener("submit",function(e){e.preventDefault();submit()});
  el["bk-edit"].onclick=function(){if(save.status==="sending")return;S.step=1;render()};
  el["bk-retry"].onclick=function(){if(save.status==="failed")saveReq()};
@@ -272,7 +272,7 @@ document.addEventListener("click",function(e){if(e.defaultPrevented||e.button||e
  var t=e.target.closest&&e.target.closest("[data-bk],[data-bk-id]");if(!t)return;
  var id=t.getAttribute("data-bk-id"),kind=t.getAttribute("data-bk");
  if(id&&find(id)){e.preventDefault();open(find(id),"fixed");return}
- if(kind==="svc"){var P=window.SS_DATA&&window.SS_DATA.page;if(!P)return;var s=find(P.type+"/"+P.slug);if(!s)return;e.preventDefault();open(s,"fixed");return}
+ if(kind==="svc"){var P=window.SS_DATA&&window.SS_DATA.page,key=P?P.type+"/"+P.slug:"",pm=location.pathname.match(/\/(s|e|t)\/([^\/]+)\/?$/);if(!key&&pm)key=pm[1]+"/"+pm[2];if(!key)return;var s=find(key);if(!s)return;e.preventDefault();open(s,"fixed");return}
  if(id){var s2=find(id);if(!s2)return;e.preventDefault();open(s2,"fixed");return}
  if(kind==="general"){e.preventDefault();open(null,"general","g")}});
 /* home: inject Book buttons and general triggers */
