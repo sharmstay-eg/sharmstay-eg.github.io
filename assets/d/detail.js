@@ -9,7 +9,7 @@ function t(o){return (o&&(o[lang()]||o.en))||""}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function ui(k){return U[k]?t(U[k]):k}
 var path=P?"/"+(P.type==="a"?"areas":P.type)+"/"+P.slug+"/":location.pathname;
-function waLink(){var l=lang(),m=GR[l]+"\n"+t(P.w)+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstayeg.com/";return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
+function waLink(){var l=lang(),n=P?t(P.w):"",m=GR[l]+(n?"\n"+n:"")+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstayeg.com/";return "https://wa.me/201027105615?text="+encodeURIComponent(m)}
 
 var EVS={exc:{en:"Not included",ru:"Не включено",ar:"غير مشمول"},daysl:{en:"Runs",ru:"Дни",ar:"أيام التشغيل"},pickupl:{en:"Pickup",ru:"Трансфер",ar:"الاستلام"},childl:{en:"Children",ru:"Дети",ar:"الأطفال"},arrange:{en:"Arrange My Evening",ru:"Организовать мой вечер",ar:"رتّبلي سهرتي"},
 carbtn:{en:"Book a car here",ru:"Заказать машину",ar:"احجز عربية"},
@@ -35,8 +35,8 @@ var BEAU={"haircut":1,"barbering":1,"hair-styling":1,"wash-blow-dry":1,"facial":
 function SP(k){var o=SPK[k];return o[lang()]||o.en}
 function spaPerks(){return P.type==="s"?'<p class="perks"><span>'+esc(SP(BEAU[P.slug]?"beauTr":"freeTr"))+'</span><span>'+esc(SP("payArr"))+'</span></p>':""}
 function waBase(msg){var l=lang();return "https://wa.me/201027105615?text="+encodeURIComponent(msg+"\n"+({en:"Page",ru:"Страница",ar:"الصفحة"})[l]+": https://sharmstayeg.com"+path+"\nRef: "+SRC+"\nhttps://sharmstayeg.com/")}
-function waEv(){var l=lang(),n=t(P.name);return waBase(({en:"Hello! I would like to arrange my evening at "+n+".",ru:"Здравствуйте! Хочу организовать вечер: "+n+".",ar:"أهلاً! عايز أرتب سهرتي في "+n+"."})[l])}
-function waCar(){var l=lang(),n=t(P.name);return waBase(({en:"Hello! I need a car (round trip) to "+n+". Please tell me the options.",ru:"Здравствуйте! Нужна машина туда и обратно: "+n+". Подскажите варианты.",ar:"أهلاً! محتاج عربية رايح جاي لـ "+n+". ممكن تقولولي الخيارات؟"})[l])}
+function waEv(){var l=lang(),n=P?t(P.name):"";return waBase(({en:"Hello! I would like to arrange my evening at "+n+".",ru:"Здравствуйте! Хочу организовать вечер: "+n+".",ar:"أهلاً! عايز أرتب سهرتي في "+n+"."})[l])}
+function waCar(){var l=lang(),n=P?t(P.name):"";return waBase(({en:"Hello! I need a car (round trip) to "+n+". Please tell me the options.",ru:"Здравствуйте! Нужна машина туда и обратно: "+n+". Подскажите варианты.",ar:"أهلاً! محتاج عربية رايح جاي لـ "+n+". ممكن تقولولي الخيارات؟"})[l])}
 function evTop(){var l=lang();
 var crumbs='<li><a href="/">'+ui("home")+'</a></li><li><a href="/#cafe">'+esc(ui("cafe"))+'</a></li><li aria-current="page">'+esc(t(P.name))+'</li>';
 var h='<section class="dhero eh'+(P.heroScrim?' scrim-l':'')+'"><div class="hbg" style="background-image:url('+P.hero+')'+(P.heroPos?';background-position:'+P.heroPos:'')+'"></div>'+(P.heroM?'<div class="hbg hbg-m" style="background-image:url('+P.heroM+')"></div>':'')+'<div class="wrap"><ul class="crumbs">'+crumbs+'</ul><p class="eyebrow">'+esc(t(P.loc))+'</p><h1>'+esc(t(P.name))+'</h1><p class="tag">'+esc(t(P.tag))+'</p><div class="hbt"><a class="cta wa" data-bk="svc" href="'+waEv()+'" target="_blank" rel="noopener">'+WA+E("arrange")+'</a> <a class="cta ghost" href="#car">'+E("carbtn")+'</a></div></div></section>';
@@ -106,8 +106,9 @@ function cl(){lb.classList.remove("on");d.classList.remove("dl")}
 lb.querySelector(".x").onclick=cl;lb.querySelector(".pv").onclick=function(){show(li-1)};lb.querySelector(".nx").onclick=function(){show(li+1)};lb.onclick=function(e){if(e.target===lb)cl()};
 var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(li+(dx<0?1:-1))});
 document.onkeydown=function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")cl();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1)}}
-var sv=d.lang||"en";try{sv=localStorage.getItem("ss-lang")||sv}catch(e){}if(L.indexOf(sv)<0)sv=d.lang||"en";d.lang=sv;
-window.SS={lang:lang,setLang:function(l){d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}if(P){render()}SS.refresh&&SS.refresh()},key:function(){return P?(P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"):"spa"},spy:function(){return SS.key()},waCustom:false,waFn:(P&&P.type==="a")?function(){return waBase(t(P.w))}:waLink};
+var sv=d.lang;if(L.indexOf(sv)<0){try{var st=localStorage.getItem("ss-lang");if(st&&L.indexOf(st)>-1)sv=st}catch(e){}if(L.indexOf(sv)<0)sv="en"}d.lang=sv;
+function altHref(l){var a=document.querySelector('link[rel="alternate"][hreflang="'+l+'"]');return a?a.getAttribute("href"):""}
+window.SS={lang:lang,setLang:function(l){if(!P){var h=altHref(l);if(h){try{localStorage.setItem("ss-lang",l)}catch(e){}location.href=h;return}}d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}if(P){render()}SS.refresh&&SS.refresh()},key:function(){return P?(P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"):"spa"},spy:function(){return SS.key()},waCustom:false,waFn:P?((P.type==="a")?function(){return waBase(t(P.w))}:waLink):null};
 if(P){render()}else{if(document.querySelector(".car")){initCar()}if(document.getElementById("lb")){bindLb()}}
 
 function shortPrice(){if(P.pz)return t(P.pz);if(typeof P.price==="string"&&P.price)return P.price;if(P.price)return t(P.price);return t(P.name)}
