@@ -999,5 +999,5 @@ var body={p_name:v("nm"),p_whatsapp:v("wa"),p_hotel:v("hotel")||null,p_date:v("d
 return fetch(URL_,{method:"POST",headers:{"Content-Type":"application/json",apikey:KEY,Authorization:"Bearer "+KEY},body:JSON.stringify(body)}).then(function(x){return x.json().catch(function(){return null}).then(function(j){return[x.ok,j]})}).then(function(a){if(a[0]){var ref=(typeof a[1]==="string"?a[1]:"");show(m.ok+ref,"ok");try{if(window.gtag)gtag("event","booking_saved",{reference:ref,service:body.p_service||"other",lang:k,form:"homepage"})}catch(e){}return{ok:true,ref:ref}}var e=(a[1]&&(a[1].message||""))||"";show(/invalid_phone/.test(e)?m.phone:/invalid_name/.test(e)?m.need:/invalid_date/.test(e)?m.date:/rate_limited/.test(e)?m.rate:m.fail,"er");return{ok:false,err:true}}).catch(function(){show(m.fail,"er");return{ok:false,err:true}})}
 window.SSSAVE=save;
 document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest("[data-send]");if(!b)return;var f=b.closest("form");if(!f)return;b.disabled=true;save(f).then(function(r){b.disabled=false;if(r.ok)f.reset()})})})();
-</script><script src="/assets/lang.js" defer></script>
+</script><script src="/assets/lang.js?v=20261218a" defer></script>
 </body></html>
