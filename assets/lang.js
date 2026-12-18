@@ -29,8 +29,8 @@
   }
   box.innerHTML = parts.join('<span class="ls-sep">·</span>');
   if (window.innerWidth <= 700) {
-    var dc = document.querySelector('.drawer .dc');
-    if (dc) { box.className = 'ls-in-drawer'; dc.appendChild(box); }
+    var drawer = document.querySelector('.drawer');
+    if (drawer) { box.className = 'ls-in-drawer'; (drawer.querySelector('.dc') || drawer).appendChild(box); }
   }
   var css = document.createElement('style');
   css.textContent =
