@@ -1,9 +1,9 @@
 (function(){
-var D=window.SS_DATA,U=D.ui,P=D.page,b=document.body,d=document.documentElement;
+var D=window.SS_DATA||{},U=D.ui||{},P=D.page||null,b=document.body,d=document.documentElement;
 var L=["en","ru","ar"];function lang(){var l=d.lang;return L.indexOf(l)<0?"en":l}
 var SRCS={ig:"Instagram",tg:"Telegram",fb:"Facebook",ta:"TripAdvisor",rd:"Reddit",web:"Website"};
 var q=(new URLSearchParams(location.search).get("src")||"").toLowerCase();var SRC=SRCS.hasOwnProperty(q)?SRCS[q]:SRCS.web;window.SRC=SRC;
-var GR={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};if(P.type==="a"&&P.w){GR=P.w}window.GR=GR;
+var GR={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};if(P&&P.type==="a"&&P.w){GR=P.w}window.GR=GR;
 var WA=D.wa;
 function t(o){return (o&&(o[lang()]||o.en))||""}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -108,7 +108,7 @@ var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{
 document.onkeydown=function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")cl();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1)}}
 var sv="en";try{sv=localStorage.getItem("ss-lang")||"en"}catch(e){}if(L.indexOf(sv)<0)sv="en";d.lang=sv;
 window.SS={lang:lang,setLang:function(l){d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}render();SS.refresh&&SS.refresh()},key:function(){return P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"},spy:function(){return SS.key()},waCustom:false,waFn:P.type==="a"?function(){return waBase(t(P.w))}:waLink};
-render();
+if(P){render()}else if(document.querySelector(".car")){initCar()}
 
 function shortPrice(){if(P.pz)return t(P.pz);if(typeof P.price==="string"&&P.price)return P.price;if(P.price)return t(P.price);return t(P.name)}
 function catOf(path){var C=window.SS_CAT||[],id=(path||"").replace(/^\//,"").replace(/\/$/,"");for(var i=0;i<C.length;i++){if(C[i].id===id)return C[i]}return null}
