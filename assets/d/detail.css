@@ -181,3 +181,5 @@ dl>div:has(dd:empty){display:none}
 .facts ol{margin:0;padding-inline-start:18px}
 .facts ol li{margin:3px 0}
 @media (max-width:560px){.facts dl>div{grid-template-columns:1fr;gap:2px}.facts{padding:16px 14px}}
+
+@media(max-width:700px){body.dp{padding-bottom:104px}}

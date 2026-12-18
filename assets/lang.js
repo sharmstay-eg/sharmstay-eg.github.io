@@ -34,6 +34,7 @@
     'padding:7px 11px;border-radius:999px;background:#141e1f;border:1px solid rgba(216,188,130,.55);' +
     'color:#F4ECDC;font:600 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.08em;' +
     'backdrop-filter:blur(6px);box-shadow:0 4px 16px rgba(0,0,0,.5)}' +
+    '@media(max-width:700px){#lang-switch{bottom:84px}}' +
     '#lang-switch a{color:#F4ECDC;text-decoration:none;opacity:.8;padding:2px 3px}' +
     '#lang-switch a:hover,#lang-switch a:focus-visible{opacity:1;text-decoration:underline}' +
     '#lang-switch .ls-on{color:#D8BC82;font-weight:700;padding:2px 3px}' +
