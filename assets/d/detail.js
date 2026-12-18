@@ -108,7 +108,7 @@ var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{
 document.onkeydown=function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")cl();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1)}}
 var sv=d.lang;if(L.indexOf(sv)<0){try{var st=localStorage.getItem("ss-lang");if(st&&L.indexOf(st)>-1)sv=st}catch(e){}if(L.indexOf(sv)<0)sv="en"}d.lang=sv;
 function altHref(l){var a=document.querySelector('link[rel="alternate"][hreflang="'+l+'"]');return a?a.getAttribute("href"):""}
-window.SS={lang:lang,setLang:function(l){if(!P){var h=altHref(l);if(h){try{localStorage.setItem("ss-lang",l)}catch(e){}location.href=h;return}}d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}if(P){render()}SS.refresh&&SS.refresh()},key:function(){return P?(P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"):"spa"},spy:function(){return SS.key()},waCustom:false,waFn:P?((P.type==="a")?function(){return waBase(t(P.w))}:waLink):null};
+window.SS={lang:lang,setLang:function(l){if(!P){var h=altHref(l);if(h){try{localStorage.setItem("ss-lang",l)}catch(e){}location.href=h;return}}d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}if(P){render()}SS.refresh&&SS.refresh()},key:function(){return P?(P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"):"spa"},spy:function(){return SS.key()},waCustom:false,waFn:(P&&P.type==="a")?function(){return waBase(t(P.w))}:waLink};
 if(P){render()}else{if(document.querySelector(".car")){initCar()}if(document.getElementById("lb")){bindLb()}}
 
 function shortPrice(){if(P.pz)return t(P.pz);if(typeof P.price==="string"&&P.price)return P.price;if(P.price)return t(P.price);return t(P.name)}
