@@ -107,7 +107,7 @@ lb.querySelector(".x").onclick=cl;lb.querySelector(".pv").onclick=function(){sho
 var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(li+(dx<0?1:-1))});
 document.onkeydown=function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")cl();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1)}}
 var sv="en";try{sv=localStorage.getItem("ss-lang")||"en"}catch(e){}if(L.indexOf(sv)<0)sv="en";d.lang=sv;
-window.SS={lang:lang,setLang:function(l){d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}render();SS.refresh&&SS.refresh()},key:function(){return P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"},spy:function(){return SS.key()},waCustom:false,waFn:P.type==="a"?function(){return waBase(t(P.w))}:waLink};
+window.SS={lang:lang,setLang:function(l){d.lang=l;try{localStorage.setItem("ss-lang",l)}catch(e){}render();SS.refresh&&SS.refresh()},key:function(){return P.sec==="cafe"?"cafe":P.type==="e"?"exp":P.type==="s"?"spa":"tr"},spy:function(){return SS.key()},waCustom:false,waFn:(P&&P.type==="a")?function(){return waBase(t(P.w))}:waLink};
 if(P){render()}else if(document.querySelector(".car")){initCar()}
 
 function shortPrice(){if(P.pz)return t(P.pz);if(typeof P.price==="string"&&P.price)return P.price;if(P.price)return t(P.price);return t(P.name)}
