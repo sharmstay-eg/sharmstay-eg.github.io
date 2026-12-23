@@ -908,6 +908,21 @@ var HASHK=(location.hash||"").replace("#","");if(location.hash){history.replaceS
 document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList.contains("pf"))return;ev.preventDefault();var p=f.getAttribute("data-msg").split("|");var v=function(n){return(f.elements[n].value||"").trim()};var r=f.querySelector("input[type=radio]:checked");var t=p[0];if(v("hotel"))t+="\n"+p[1]+": "+v("hotel");if(v("day"))t+="\n"+p[2]+": "+v("day");if(v("tm"))t+="\n"+p[3]+": "+v("tm");t+="\n"+p[4]+": "+v("g");if(r)t+="\n"+p[5]+": "+r.value;if(v("notes"))t+="\n"+p[7]+": "+v("notes");t+="\n"+p[6]+"\nRef: "+(window.SRC||"Website")+"\nhttps://sharmstayeg.com/";var url="https://wa.me/201027105615?text="+encodeURIComponent(t);var w=null;try{w=window.open("","_blank")}catch(e){}var go=function(){try{if(w&&!w.closed){w.location.replace(url);return}}catch(e){}window.open(url,"_blank","noopener")};if(f.getAttribute("data-saved")){go();return}var S=window.SSSAVE;if(!S){go();return}S(f).then(function(res){if(res.ok){f.setAttribute("data-saved","1");go();return}if(res.err){var k=f.getAttribute("data-k"),m=(window.SSM&&window.SSM[k])||{};var st=f.querySelector("[data-st]");if(st&&m.unc){st.textContent=m.unc+" ";st.className="note er";var rb=document.createElement("button");rb.type="button";rb.className="rt";rb.textContent=m.retry||"Retry";rb.onclick=function(){rb.remove();S(f).then(function(x){if(x.ok){f.setAttribute("data-saved","1")}})};st.appendChild(rb)}}go()});});
 
 
+/* Copy of every plan-your-trip enquiry to info@sharmstayeg.com via Web3Forms.
+   Capture phase so it fires before the WhatsApp handoff below. Fire and forget:
+   it never waits on the network, never cancels the submit, and a failed or
+   blocked request cannot stop WhatsApp from opening. */
+(function(){var KEY="f6aed151-f430-40d9-9868-6ddccd858c45";
+document.addEventListener("submit",function(ev){var f=ev.target;if(!f||!f.classList||!f.classList.contains("pf"))return;try{var v=function(n){return((f.elements[n]&&f.elements[n].value)||"").trim()};
+if(v("hp"))return;var r=f.querySelector("input[type=radio]:checked");var d=new URLSearchParams();
+d.set("access_key",KEY);d.set("from_name","Sharm Stay website");
+d.set("subject","Sharm Stay enquiry: "+(v("nm")||"website")+" | "+(v("day")||"no date"));
+d.set("Name",v("nm"));d.set("WhatsApp",v("wa"));d.set("Hotel",v("hotel"));d.set("Date",v("day"));d.set("Time",v("tm"));d.set("Guests",v("g"));
+d.set("Service",r?r.value:"");d.set("Pickup",v("pickup"));d.set("Notes",v("notes"));
+d.set("Language",f.getAttribute("data-k")||"");d.set("Page",location.pathname+location.search);d.set("Ref",window.SRC||"Website");
+fetch("https://api.web3forms.com/submit",{method:"POST",mode:"no-cors",keepalive:true,body:d}).catch(function(){})}catch(e){}},true)})();
+
+
 var SRCS={ig:"Instagram",tg:"Telegram",fb:"Facebook",ta:"TripAdvisor",rd:"Reddit",web:"Website"};
 var q=(new URLSearchParams(location.search).get("src")||"").toLowerCase();var SRC=SRCS.hasOwnProperty(q)?SRCS[q]:SRCS.web;window.SRC=SRC;
 var GR={en:"Hello! I would like to plan my stay in Sharm El Sheikh.",ru:"Здравствуйте! Хочу спланировать отдых в Шарм-эль-Шейхе.",ar:"أهلاً! عايز أخطط رحلتي في شرم الشيخ."};
