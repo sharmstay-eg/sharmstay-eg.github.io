@@ -909,18 +909,21 @@ document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList.
 
 
 /* Copy of every plan-your-trip enquiry to info@sharmstayeg.com via Web3Forms.
-   Capture phase so it fires before the WhatsApp handoff below. Fire and forget:
-   it never waits on the network, never cancels the submit, and a failed or
-   blocked request cannot stop WhatsApp from opening. */
+   Runs in the capture phase, so it fires before the WhatsApp handoff and before
+   the booking request is saved. Fire and forget: it never waits on the network,
+   never cancels anything, and a failed or blocked request cannot stop WhatsApp
+   from opening or the request from being saved. */
 (function(){var KEY="f6aed151-f430-40d9-9868-6ddccd858c45";
-document.addEventListener("submit",function(ev){var f=ev.target;if(!f||!f.classList||!f.classList.contains("pf"))return;try{var v=function(n){return((f.elements[n]&&f.elements[n].value)||"").trim()};
+function copy(f,via){try{var v=function(n){return((f.elements[n]&&f.elements[n].value)||"").trim()};
 if(v("hp"))return;var r=f.querySelector("input[type=radio]:checked");var d=new URLSearchParams();
 d.set("access_key",KEY);d.set("from_name","Sharm Stay website");
 d.set("subject","Sharm Stay enquiry: "+(v("nm")||"website")+" | "+(v("day")||"no date"));
 d.set("Name",v("nm"));d.set("WhatsApp",v("wa"));d.set("Hotel",v("hotel"));d.set("Date",v("day"));d.set("Time",v("tm"));d.set("Guests",v("g"));
 d.set("Service",r?r.value:"");d.set("Pickup",v("pickup"));d.set("Notes",v("notes"));
-d.set("Language",f.getAttribute("data-k")||"");d.set("Page",location.pathname+location.search);d.set("Ref",window.SRC||"Website");
-fetch("https://api.web3forms.com/submit",{method:"POST",mode:"no-cors",keepalive:true,body:d}).catch(function(){})}catch(e){}},true)})();
+d.set("Language",f.getAttribute("data-k")||"");d.set("Page",location.pathname+location.search);d.set("Ref",window.SRC||"Website");d.set("Via",via);
+fetch("https://api.web3forms.com/submit",{method:"POST",mode:"no-cors",keepalive:true,body:d}).catch(function(){})}catch(e){}}
+document.addEventListener("submit",function(ev){var f=ev.target;if(!f||!f.classList||!f.classList.contains("pf"))return;copy(f,"Continue on WhatsApp")},true);
+document.addEventListener("click",function(ev){var b=ev.target&&ev.target.closest&&ev.target.closest("[data-send]");if(!b)return;var f=b.closest("form");if(!f||!f.classList.contains("pf"))return;copy(f,"Send booking request")},true)})();
 
 
 var SRCS={ig:"Instagram",tg:"Telegram",fb:"Facebook",ta:"TripAdvisor",rd:"Reddit",web:"Website"};
