@@ -65,8 +65,8 @@ footer a{color:#B9B5AA;text-decoration:none;border-bottom:1px solid rgba(185,181
 <main>
 <nav class="langs" aria-label="Language"><a href="/enquiry/" hreflang="en" aria-current="true">EN</a><a href="/ar/enquiry/" hreflang="ar" lang="ar">العربية</a></nav>
 <img class="logo" src="/assets/brand/sharmstay-lockup-gold-on-green.png" alt="Sharm Stay" width="150" height="142">
-<h1>Send an enquiry</h1>
-<p class="sub">Tell us what you need and when. We reply on WhatsApp with a plan and a price.</p>
+<h1 id="h1">Send an enquiry</h1>
+<p class="sub" id="sub">Tell us what you need and when. We reply on WhatsApp with a plan and a price.</p>
 
 <form id="f" method="POST" action="https://api.web3forms.com/submit">
 <input type="hidden" name="access_key" value="f6aed151-f430-40d9-9868-6ddccd858c45">
@@ -137,7 +137,7 @@ f.addEventListener('submit',function(e){
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(o)})
     .then(function(r){return r.json()})
     .then(function(j){
-      if(j&&j.success){f.hidden=true;done.hidden=false;window.scrollTo(0,0);try{gtag('event','generate_lead',{form:'enquiry'})}catch(e){}}
+      if(j&&j.success){f.hidden=true;var hh=document.getElementById('h1'),ss=document.getElementById('sub');if(hh)hh.hidden=true;if(ss)ss.hidden=true;done.hidden=false;window.scrollTo(0,0);try{gtag('event','generate_lead',{form:'enquiry'})}catch(e){}}
       else{throw new Error('rejected')}
     })
     .catch(function(){btn.disabled=false;err.hidden=false});
